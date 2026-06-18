@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rohit Sen - UX Designer and Accessibility Specialist. Creating inclusive digital experiences through accessible design.">
+    <title>Rohit Sen | UX Designer & Accessibility Specialist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <a href="#" class="nav-logo" aria-label="Rohit Sen - Home">RS</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+        <ul class="mobile-nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-content">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 id="hero-heading">Rohit Sen</h1>
+                <p class="hero-title">UX Designer & Accessibility Specialist</p>
+                <p class="hero-description">
+                    I design inclusive digital experiences that work for everyone.
+                    With expertise in WCAG compliance, assistive technologies, and user-centered design,
+                    I bridge the gap between accessibility requirements and beautiful, functional interfaces.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section" aria-labelledby="about-heading">
+            <div class="container">
+                <h2 id="about-heading">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            I'm a Computer Science student at Seattle University with a passion for creating
+                            technology that's accessible to all. My work focuses on the intersection of
+                            UX design, frontend development, and digital accessibility.
+                        </p>
+                        <p>
+                            Through internships at organizations like the American Foundation for the Blind,
+                            Bocoup (partnered with AAPD), and my freelance consulting work, I've developed
+                            deep expertise in WCAG standards, assistive technology testing, and inclusive
+                            design principles.
+                        </p>
+                        <p>
+                            I believe that accessibility isn't an afterthought—it's a fundamental aspect
+                            of good design that benefits everyone.
+                        </p>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3>Design</h3>
+                            <ul>
+                                <li>User Research</li>
+                                <li>Wireframing</li>
+                                <li>Prototyping</li>
+                                <li>Information Architecture</li>
+                                <li>Interaction Design</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Accessibility</h3>
+                            <ul>
+                                <li>WCAG 2.1 (AA/AAA)</li>
+                                <li>NVDA & VoiceOver</li>
+                                <li>TalkBack</li>
+                                <li>Accessibility Auditing</li>
+                                <li>Inclusive Design</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Development</h3>
+                            <ul>
+                                <li>React</li>
+                                <li>JavaScript</li>
+                                <li>Kotlin</li>
+                                <li>Python</li>
+                                <li>ARIA Implementation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section" aria-labelledby="projects-heading">
+            <div class="container">
+                <h2 id="projects-heading">Featured Projects</h2>
+                <p class="section-intro">
+                    A selection of UX design and accessibility work demonstrating my approach
+                    to creating inclusive, user-centered digital experiences.
+                </p>
+
+                <!-- Project 1: Medishield -->
+                <article class="project-card" aria-labelledby="project-medishield">
+                    <div class="project-images">
+                        <div class="project-image-grid medishield-grid">
+                            <figure>
+                                <img src="images/medishield-login.png" alt="Medishield login page with dark blue theme featuring username and password fields, SSO and Passkey options, and security compliance badges" loading="lazy">
+                                <figcaption>Login Page</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-verify.png" alt="Medishield Step 1 of 2 Identity Check screen showing credential verification progress with loading indicator" loading="lazy">
+                                <figcaption>Identity Verification</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-session.png" alt="Medishield Step 2 of 2 Session Setup screen establishing encrypted HIPAA-compliant session" loading="lazy">
+                                <figcaption>Session Setup</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-2fa.png" alt="Medishield two-factor authentication page with 6-digit code input, trust device option, and alternative verification methods" loading="lazy">
+                                <figcaption>2FA Code Entry</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Freelance Consulting</span>
+                        <h3 id="project-medishield">Medishield Cybersecurity</h3>
+                        <p class="project-role">UX Design & Accessibility Consulting</p>
+                        <p class="project-description">
+                            Designed the complete end-to-end user flows, layout wireframes, and interactive
+                            prototypes for a healthcare cybersecurity platform's authentication system. The
+                            project focused on creating a secure yet frictionless sign-in experience that
+                            meets HIPAA compliance requirements.
+                        </p>
+                        <div class="project-highlights">
+                            <h4>Key Contributions</h4>
+                            <ul>
+                                <li>Designed login page and secure two-factor authentication (2FA) interface minimizing sign-in friction and cognitive load</li>
+                                <li>Conducted comprehensive accessibility audits for AA and AAA standards using automated tools and manual NVDA testing</li>
+                                <li>Developed automated accessibility testing suite using Pytest to validate WCAG 2.1 compliance</li>
+                                <li>Enhanced ARIA accessibility and built intuitive global navigation menus</li>
+                                <li>Integrated multi-language pack for assistive technology users</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span>WCAG 2.1</span>
+                            <span>HIPAA Compliance</span>
+                            <span>2FA Design</span>
+                            <span>ARIA</span>
+                            <span>Accessibility Testing</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Medishield Mobile App -->
+                <article class="project-card project-card-reverse" aria-labelledby="project-medishield-mobile">
+                    <div class="project-images">
+                        <div class="project-image-grid medishield-grid">
+                            <figure>
+                                <img src="images/medishield-mobile-login.jpeg" alt="Medishield Cybersecurity iOS sign-in screen with email and password fields, Keep me signed in toggle, and HIPAA SOC 2 Type II compliance badges" loading="lazy">
+                                <figcaption>Secure Sign-In</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-mobile-dashboard.jpeg" alt="Medishield mobile dashboard showing risk score 6.4, 12 open assessments, 14 pending tasks, 22 evidence items, 6-month risk trend chart, and 65% assessment progress" loading="lazy">
+                                <figcaption>Threat Dashboard</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-mobile-assessments.jpeg" alt="Assessments screen listing HIPAA Risk Assessment at 72%, NIST CSF Evaluation at 91%, SOC 2 Readiness at 18%, and CIS Controls Audit complete across multiple clients" loading="lazy">
+                                <figcaption>Compliance Assessments</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-mobile-tasks.jpeg" alt="Tasks screen showing 5 open and 6 overdue items including firewall configuration review, encryption certificate update, and HIPAA risk assessment tasks with priority and due date labels" loading="lazy">
+                                <figcaption>Incident Task Routing</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Freelance Consulting</span>
+                        <h3 id="project-medishield-mobile">Medishield Cybersecurity — Mobile App</h3>
+                        <p class="project-role">iOS Developer & Accessibility Engineer</p>
+                        <p class="project-description">
+                            Architected and built a secure, full-stack mobile application in Swift for iOS,
+                            providing corporate CISOs and clinical IT staff with mobile-first threat telemetry
+                            and incident routing. Integrated React and Docker with Supabase container stacks
+                            to establish an independent data pipeline for multi-role notification routing and
+                            lightweight numeric alert patterns.
+                        </p>
+                        <div class="project-highlights">
+                            <h4>Key Contributions</h4>
+                            <ul>
+                                <li>Built the full iOS application in Swift with a React/Docker backend and Supabase data pipeline for real-time multi-role incident notifications</li>
+                                <li>Achieved strict WCAG Level AAA compliance gates across the entire mobile interface</li>
+                                <li>Implemented audible emergency alarms and tactical haptic feedback for split-second mitigation decisions under high-stress scenarios</li>
+                                <li>Optimized layout for clinical environments, ensuring error-free operation under stress with high-contrast, accessible typography and touch targets</li>
+                                <li>Delivered a multi-client compliance dashboard covering HIPAA, NIST CSF, SOC 2, ISO 27001, and PCI-DSS frameworks</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span>Swift / iOS</span>
+                            <span>React</span>
+                            <span>Docker</span>
+                            <span>Supabase</span>
+                            <span>WCAG AAA</span>
+                            <span>HIPAA</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: ReadEase -->
+                <article class="project-card project-card-reverse" aria-labelledby="project-readease">
+                    <div class="project-images">
+                        <div class="project-image-grid readease-grid">
+                            <figure class="featured-image">
+                                <img src="images/readease-login.png" alt="ReadEase login page with warm gradient design, email and password fields, and welcome back messaging for returning users" loading="lazy">
+                                <figcaption>Login Page</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/readease-signup.png" alt="ReadEase registration page with role selection, user details form, and school/teacher selection dropdowns" loading="lazy">
+                                <figcaption>Registration Flow</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/readease-alt.png" alt="ReadEase clean signup form with student role selection, name, email, password fields, and school selection" loading="lazy">
+                                <figcaption>Student Signup</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Capstone Project</span>
+                        <h3 id="project-readease">ReadEase (ThoughtsCost)</h3>
+                        <p class="project-role">Frontend Developer & UX Designer</p>
+                        <p class="project-description">
+                            Engineered accessible UI features for an educational platform supporting students
+                            with reading disabilities, including dyslexia and cognitive processing challenges.
+                            The platform includes real-time audio recording interfaces and progress indicators
+                            designed with WCAG 2.1 AAA compliance.
+                        </p>
+                        <div class="project-highlights">
+                            <h4>Key Contributions</h4>
+                            <ul>
+                                <li>Integrated WCAG 2.1 AAA standards into the frontend development lifecycle</li>
+                                <li>Designed state visualizations for recording workflows including time-elapsed banners and microphone status indicators</li>
+                                <li>Conducted rigorous manual accessibility testing focusing on keyboard navigation and visual affordances</li>
+                                <li>Optimized information architecture ensuring all interactive elements remain accessible via assistive technologies</li>
+                                <li>Reduced user anxiety through clear visual feedback and functional clarity</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span>WCAG 2.1 AAA</span>
+                            <span>Educational Tech</span>
+                            <span>Inclusive Design</span>
+                            <span>React</span>
+                            <span>Cognitive Accessibility</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- AI Projects Section -->
+                <div class="projects-secondary">
+                    <h3 class="secondary-heading">AI-Powered Accessibility Projects</h3>
+                    <div class="project-mini-grid">
+                        <article class="project-mini" aria-labelledby="project-alttext">
+                            <h4 id="project-alttext">AltText Jetson</h4>
+                            <p class="project-mini-subtitle">Real-Time AI Image Captioning</p>
+                            <p>
+                                AI-based accessibility tool on NVIDIA Jetson that generates real-time
+                                alt text descriptions from webcam input, enabling visually impaired users
+                                to access live image descriptions on affordable edge hardware.
+                            </p>
+                            <div class="project-mini-tags">
+                                <span>NVIDIA Jetson</span>
+                                <span>VILA-2.7B</span>
+                                <span>Assistive Tech</span>
+                            </div>
+                        </article>
+
+                        <article class="project-mini" aria-labelledby="project-equalplace">
+                            <h4 id="project-equalplace">EqualPlace</h4>
+                            <p class="project-mini-subtitle">Campus Accessibility Finder</p>
+                            <p>
+                                AI-powered Android app using Kotlin to help students and visitors
+                                locate and evaluate accessible venues on college campuses, promoting
+                                independent navigation for users with disabilities.
+                            </p>
+                            <div class="project-mini-tags">
+                                <span>Android</span>
+                                <span>Kotlin</span>
+                                <span>AI/ML</span>
+                            </div>
+                        </article>
+
+                        <article class="project-mini" aria-labelledby="project-visiaide">
+                            <h4 id="project-visiaide">VisiAide</h4>
+                            <p class="project-mini-subtitle">Photo Recognition for Accessibility</p>
+                            <p>
+                                Android app using GPT-4 for real-time image recognition, helping
+                                visually impaired users identify product details like expiration dates,
+                                ingredients, and allergens through a conversational interface.
+                            </p>
+                            <div class="project-mini-tags">
+                                <span>GPT-4</span>
+                                <span>Computer Vision</span>
+                                <span>Kotlin</span>
+                            </div>
+                        </article>
+
+                        <article class="project-mini" aria-labelledby="project-vocaltext">
+                            <h4 id="project-vocaltext">VocalText</h4>
+                            <p class="project-mini-subtitle">Audio Summarization Tool</p>
+                            <p>
+                                GPT-4 powered app that generates audio summaries of web content,
+                                improving accessibility and reducing screen reader dependence for
+                                visually impaired users.
+                            </p>
+                            <div class="project-mini-tags">
+                                <span>GPT-4</span>
+                                <span>Audio</span>
+                                <span>Web Accessibility</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section" aria-labelledby="experience-heading">
+            <div class="container">
+                <h2 id="experience-heading">Experience</h2>
+                <div class="timeline">
+                    <article class="timeline-item" aria-labelledby="exp-medishield">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">November 2025 – Present</span>
+                            <h3 id="exp-medishield">Freelance Accessibility Consultant</h3>
+                            <p class="timeline-company">Medishield Cybersecurity · Seattle, WA</p>
+                            <p>
+                                Leading accessibility initiatives for a healthcare cybersecurity platform,
+                                including UX design, automated testing implementation, and WCAG compliance audits.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item" aria-labelledby="exp-thoughtscost">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">September 2025 – Present</span>
+                            <h3 id="exp-thoughtscost">Frontend Developer – Capstone Project</h3>
+                            <p class="timeline-company">ThoughtsCost · Seattle, WA</p>
+                            <p>
+                                Engineering accessible UI features for an educational platform supporting
+                                students with reading disabilities, ensuring WCAG 2.1 AAA compliance.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item" aria-labelledby="exp-bocoup">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">June 2025 – July 2025</span>
+                            <h3 id="exp-bocoup">Software Engineering Intern</h3>
+                            <p class="timeline-company">Bocoup (with AAPD) · Boston, MA</p>
+                            <p>
+                                Designed information architecture for the ARIA-AT platform and developed
+                                accessible frontend features, optimizing screen reader UX and integrating
+                                automated accessibility testing into CI/CD pipelines.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item" aria-labelledby="exp-afb">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">June 2024 – August 2024</span>
+                            <h3 id="exp-afb">Digital Accessibility Intern</h3>
+                            <p class="timeline-company">American Foundation for the Blind · Arlington, VA</p>
+                            <p>
+                                Conducted accessibility evaluations using assistive technologies,
+                                applied inclusive design principles, and provided recommendations
+                                for interface improvements based on screen reader testing.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading">Let's Connect</h2>
+                <p class="contact-intro">
+                    I'm currently seeking UX Design opportunities where I can apply my expertise
+                    in accessibility and inclusive design. Let's discuss how I can contribute to your team.
+                </p>
+                <div class="contact-methods">
+                    <a href="mailto:rohitsen@outlook.com" class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                            </svg>
+                        </span>
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">rohitsen@outlook.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/rohit-sen-b6a02925a/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect width="4" height="12" x="2" y="9"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </span>
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">Connect with me</span>
+                    </a>
+                    <a href="tel:425-444-1786" class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </span>
+                        <span class="contact-label">Phone</span>
+                        <span class="contact-value">425-444-1786</span>
+                    </a>
+                </div>
+                <div class="resume-download">
+                    <a href="files/Rohit Sen - ResumeAccessibilityJune2026.pdf" class="btn btn-primary" download>
+                        Download Resume (PDF)
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <nav class="footer-nav" aria-label="Site map">
+                <ul class="footer-nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <p>&copy; 2026 Rohit Sen. Designed with accessibility in mind.</p>
+            <p class="footer-note">
+                This portfolio is WCAG 2.1 AAA compliant.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close image preview">&times;</button>
+        <figure class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <figcaption id="lightbox-caption"></figcaption>
+        </figure>
+        <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
