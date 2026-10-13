@@ -33,14 +33,14 @@
     </header>
 
     <!-- Mobile Menu -->
-    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
         <ul class="mobile-nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-    </div>
+    </nav>
 
     <main id="main-content">
         <!-- Hero Section -->
@@ -48,10 +48,10 @@
             <div class="hero-content">
                 <p class="hero-greeting">Hello, I'm</p>
                 <h1 id="hero-heading">Rohit Sen</h1>
-                <p class="hero-title">UX Designer & Accessibility Specialist</p>
+                <p class="hero-title"><abbr title="User Experience">UX</abbr> Designer & Accessibility Specialist</p>
                 <p class="hero-description">
                     I design inclusive digital experiences that work for everyone.
-                    With expertise in WCAG compliance, assistive technologies, and user-centered design,
+                    With expertise in <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> compliance, assistive technologies, and user-centered design,
                     I bridge the gap between accessibility requirements and beautiful, functional interfaces.
                 </p>
                 <div class="hero-cta">
@@ -74,7 +74,7 @@
                         </p>
                         <p>
                             Through internships at organizations like the American Foundation for the Blind,
-                            Bocoup (partnered with AAPD), and my freelance consulting work, I've developed
+                            Bocoup (partnered with <abbr title="American Association of People with Disabilities">AAPD</abbr>), and my freelance consulting work, I've developed
                             deep expertise in WCAG standards, assistive technology testing, and inclusive
                             design principles.
                         </p>
@@ -98,7 +98,7 @@
                             <h3>Accessibility</h3>
                             <ul>
                                 <li>WCAG 2.1 (AA/AAA)</li>
-                                <li>NVDA & VoiceOver</li>
+                                <li><abbr title="NonVisual Desktop Access">NVDA</abbr> &amp; VoiceOver</li>
                                 <li>TalkBack</li>
                                 <li>Accessibility Auditing</li>
                                 <li>Inclusive Design</li>
@@ -111,7 +111,7 @@
                                 <li>JavaScript</li>
                                 <li>Kotlin</li>
                                 <li>Python</li>
-                                <li>ARIA Implementation</li>
+                                <li><abbr title="Accessible Rich Internet Applications">ARIA</abbr> Implementation</li>
                             </ul>
                         </div>
                     </div>
@@ -130,8 +130,8 @@
 
                 <!-- Project 1: Medishield -->
                 <article class="project-card" aria-labelledby="project-medishield">
-                    <div class="project-images">
-                        <div class="project-image-grid medishield-grid">
+                    <div class="project-images project-images-top">
+                        <div class="project-image-grid medishield-grid medishield-web-grid">
                             <figure>
                                 <img src="images/medishield-incident-manager.png" alt="MediShield Incident Manager command center for an active ransomware incident, with a system status bar, a map of clinic locations marked healthy, in progress, or critical, a timeline of logged decisions with rationale and outcome, a team response tracker, and an evidence checklist" loading="lazy">
                                 <figcaption>Incident Manager</figcaption>
@@ -145,6 +145,14 @@
                                 <figcaption>Exercise Setup</figcaption>
                             </figure>
                             <figure>
+                                <img src="images/medishield-scenario-brief.png" alt="Ransomware on the EHR scenario brief rated Intermediate at about 60 minutes, listing six learning objectives, the five participant roles with their responsibilities, and a notice that the scenario is synthetic with no real patient data" loading="lazy">
+                                <figcaption>Scenario Brief</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-role-assignment.png" alt="Assign Roles panel with an Assign someone dropdown beside each of five roles: IT / Security Lead, Privacy and Compliance Officer, Clinical Operations Lead, Communications Lead, and Executive Sponsor, above a Create Session button" loading="lazy">
+                                <figcaption>Role Assignment</figcaption>
+                            </figure>
+                            <figure>
                                 <img src="images/medishield-board-prep.png" alt="MediShield Board Meeting Prep page with a boardroom scene, usage statistics, an upcoming board meetings panel with a countdown to the next meeting, past board decks, and tips for success" loading="lazy">
                                 <figcaption>Board Meeting Prep</figcaption>
                             </figure>
@@ -156,6 +164,28 @@
                                 <img src="images/medishield-2fa.png" alt="MediShield two-factor authentication page with six single-digit code inputs, a Verify and Continue button, and a sign out link for users who lost access to their authenticator" loading="lazy">
                                 <figcaption>2FA Code Entry</figcaption>
                             </figure>
+                            <figure>
+                                <img src="images/medishield-identity-verified.png" alt="Identity verified screen with a loading indicator and a three-step progress list: second factor confirmed, upgrading session security, and opening workspace" loading="lazy">
+                                <figcaption>Identity Verified</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-profile.png" alt="Profile settings page with a profile photo and upload and remove buttons, fields for name, sign-in email, phone number, clinic name, and clinic address, an Add Email button, and a Change Password button" loading="lazy">
+                                <figcaption>Profile Settings</figcaption>
+                            </figure>
+                            <div class="portrait-row">
+                                <figure>
+                                    <img src="images/medishield-accessibility-settings.png" alt="Accessibility Settings panel with theme options Light and Dark, font options Standard, Open Sans, Roboto, Montserrat, and Dyslexia-Friendly, and color contrast options Default and High Contrast Black/Yellow" loading="lazy">
+                                    <figcaption>Accessibility Settings</figcaption>
+                                </figure>
+                                <figure>
+                                    <img src="images/medishield-accessibility-settings-2.png" alt="Lower half of the Accessibility Settings panel with text size options Default, Large, and Larger, text spacing options Default and Wide, animations Enabled or Disabled, and images Visible or Hidden" loading="lazy">
+                                    <figcaption>Text, Motion &amp; Images</figcaption>
+                                </figure>
+                                <figure>
+                                    <img src="images/medishield-chatbot.png" alt="MediShield Chatbot window prompting the user to ask where to find something, with a text field, a microphone button, a speaker button, and a send button" loading="lazy">
+                                    <figcaption>Navigation Chatbot</figcaption>
+                                </figure>
+                            </div>
                         </div>
                     </div>
                     <div class="project-content">
@@ -169,11 +199,45 @@
                             breach, to briefing the board on the results, to running a live response.
                         </p>
                         <div class="project-highlights">
-                            <h4>Enterprise Features I Led</h4>
+                            <h4>Tabletop Exercises (Enterprise) — Feature Lead</h4>
                             <ul>
-                                <li><strong>Tabletop Exercises:</strong> unlimited, AI-orchestrated incident response simulations with role assignments, giving teams documented proof of readiness for regulators and boards</li>
-                                <li><strong>Board Meeting Prep:</strong> turns exercise results into an auto-generated 7-slide deck and executive brief, with AI-powered Q&amp;A rehearsal</li>
-                                <li><strong>Incident Manager:</strong> real-time command center for live breach response with a clinic status map, decision timeline, team tracker, integrated chat, quick actions, and a full decision audit trail for compliance</li>
+                                <li>Unlimited incident response simulations built for a quarterly cadence, with no per-exercise fee</li>
+                                <li>AI-orchestrated scenarios in which the team role-plays an incident with an AI Incident Manager</li>
+                                <li>Scenario library plus custom exercises, each with a difficulty level, estimated duration, and learning objectives, such as the 60-minute Ransomware on the <abbr title="electronic health record">EHR</abbr> scenario</li>
+                                <li>Role assignment for every seat at the table: IT / Security Lead, Privacy &amp; Compliance Officer, Clinical Operations Lead, Communications Lead, and Executive Sponsor</li>
+                                <li>Sessions can be linked to a client engagement so each run is recorded against its Incident Readiness milestone</li>
+                                <li>Synthetic training scenarios with an in-product reminder never to paste real <abbr title="protected health information">PHI</abbr></li>
+                                <li>Gives teams proof of readiness for regulators and boards as <abbr title="Health Insurance Portability and Accountability Act">HIPAA</abbr> compliance evidence</li>
+                            </ul>
+                        </div>
+                        <div class="project-highlights">
+                            <h4>Board Meeting Prep (Enterprise) — Feature Lead</h4>
+                            <ul>
+                                <li>Auto-generates a 7-slide board deck and an Executive Brief from tabletop exercise results</li>
+                                <li>AI-powered Q&amp;A rehearsal ahead of the board meeting</li>
+                                <li>Turns training into boardroom-ready materials in minutes</li>
+                                <li>Tracks upcoming board meetings with a countdown and keeps past board decks on hand</li>
+                            </ul>
+                        </div>
+                        <div class="project-highlights">
+                            <h4>Incident Manager — Feature Lead</h4>
+                            <ul>
+                                <li>Real-time command center for live breach response</li>
+                                <li>Geographic map showing the status of every clinic location as healthy, incident in progress, or critical</li>
+                                <li>System status bar covering EHR, backup, email, patient portal, and firewall, alongside patient records at risk</li>
+                                <li>Timeline that logs every decision with the options considered, who decided, why, and the outcome</li>
+                                <li>Team tracker showing who is doing what, plus an evidence checklist</li>
+                                <li>Integrated chat and quick-action buttons for critical moves: notify the board, contact forensics, and draft a patient letter</li>
+                                <li>Full decision audit trail for compliance</li>
+                            </ul>
+                        </div>
+                        <div class="project-highlights">
+                            <h4>Accessibility &amp; Platform Experience</h4>
+                            <ul>
+                                <li>Accessibility Settings panel with light and dark themes, a dyslexia-friendly font option, high-contrast black/yellow mode, adjustable text size and spacing, and toggles to disable animations or hide images</li>
+                                <li>Navigation chatbot that takes users to the right page from a plain-language request, with microphone and audio controls</li>
+                                <li>Sign-in flow with authenticator-based <abbr title="two-factor authentication">2FA</abbr> and step-by-step identity verification progress</li>
+                                <li>Profile settings for photo, contact and clinic details, additional emails, and password</li>
                             </ul>
                         </div>
                         <div class="project-highlights">
@@ -405,7 +469,7 @@
                             <p>
                                 Designed information architecture for the ARIA-AT platform and developed
                                 accessible frontend features, optimizing screen reader UX and integrating
-                                automated accessibility testing into CI/CD pipelines.
+                                automated accessibility testing into <abbr title="continuous integration and continuous delivery">CI/CD</abbr> pipelines.
                             </p>
                         </div>
                     </article>
@@ -455,7 +519,7 @@
                             </svg>
                         </span>
                         <span class="contact-label">LinkedIn</span>
-                        <span class="contact-value">Connect with me</span>
+                        <span class="contact-value">Connect with me <span class="visually-hidden">(opens in a new tab)</span></span>
                     </a>
                     <a href="tel:425-444-1786" class="contact-card">
                         <span class="contact-icon" aria-hidden="true">
@@ -468,7 +532,7 @@
                     </a>
                 </div>
                 <div class="resume-download">
-                    <a href="files/Rohit Sen - ResumeAccessibilityJune2026.pdf" class="btn btn-primary" download>
+                    <a href="files/RohitSen_ResumeOctober2026.pdf" class="btn btn-primary" download>
                         Download Resume (PDF)
                     </a>
                 </div>
@@ -499,7 +563,7 @@
         <button class="lightbox-close" aria-label="Close image preview">&times;</button>
         <figure class="lightbox-content">
             <img id="lightbox-img" src="" alt="">
-            <figcaption id="lightbox-caption"></figcaption>
+            <figcaption id="lightbox-caption" aria-live="polite"></figcaption>
         </figure>
         <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
         <button class="lightbox-next" aria-label="Next image">&#10095;</button>

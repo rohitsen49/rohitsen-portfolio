@@ -41,6 +41,8 @@
     }
 
     function openMobileMenu() {
+        // Sit directly below the fixed header so no link is hidden behind it
+        mobileMenu.style.top = `${header?.offsetHeight || 60}px`;
         mobileMenu.classList.add('active');
         mobileMenu.setAttribute('aria-hidden', 'false');
         mobileMenuToggle.setAttribute('aria-expanded', 'true');
@@ -215,23 +217,34 @@
             openLightbox(img.src, img.alt, caption?.textContent || '');
         });
 
-        // Keyboard accessibility - open on Enter
-        figure.setAttribute('tabindex', '0');
-        figure.setAttribute('role', 'button');
-        figure.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                figure.click();
-            }
-        });
+        // Keyboard accessibility - wrap the image in a native button so it is
+        // focusable, announced as a button, and opens on Enter or Space
+        const img = figure.querySelector('img');
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'image-button';
+        const hint = document.createElement('span');
+        hint.className = 'visually-hidden';
+        hint.textContent = 'Enlarge image: ';
+        img.parentNode.insertBefore(button, img);
+        button.appendChild(hint);
+        button.appendChild(img);
     });
+
+    // Page regions hidden from keyboard and assistive tech while the lightbox is open
+    const pageRegions = document.querySelectorAll('.skip-link, .header, .mobile-menu, main, .footer');
+
+    function captionWithPosition(caption) {
+        return `${caption} (image ${currentImageIndex + 1} of ${currentGallery.length})`;
+    }
 
     function openLightbox(src, alt, caption) {
         lightboxImg.src = src;
         lightboxImg.alt = alt;
-        lightboxCaption.textContent = caption;
+        lightboxCaption.textContent = captionWithPosition(caption);
         lightbox.classList.add('active');
         lightbox.setAttribute('aria-hidden', 'false');
+        pageRegions.forEach(region => { region.inert = true; });
         lightboxClose.focus();
         document.body.style.overflow = 'hidden';
     }
@@ -239,10 +252,12 @@
     function closeLightbox() {
         lightbox.classList.remove('active');
         lightbox.setAttribute('aria-hidden', 'true');
+        pageRegions.forEach(region => { region.inert = false; });
         document.body.style.overflow = '';
         // Return focus to the image that was clicked
-        if (currentGallery[currentImageIndex]) {
-            currentGallery[currentImageIndex].focus();
+        const opener = currentGallery[currentImageIndex]?.querySelector('.image-button');
+        if (opener) {
+            opener.focus();
         }
     }
 
@@ -262,7 +277,7 @@
         const caption = figure.querySelector('figcaption');
         lightboxImg.src = img.src;
         lightboxImg.alt = img.alt;
-        lightboxCaption.textContent = caption?.textContent || '';
+        lightboxCaption.textContent = captionWithPosition(caption?.textContent || '');
     }
 
     // Event listeners
@@ -292,6 +307,16 @@
 
             if (e.key === 'Escape') {
                 closeLightbox();
+            } else if (e.key === 'Tab') {
+                // Keep focus inside the dialog
+                const controls = [lightboxClose, lightboxPrev, lightboxNext];
+                const index = controls.indexOf(document.activeElement);
+                e.preventDefault();
+                if (e.shiftKey) {
+                    controls[(index - 1 + controls.length) % controls.length].focus();
+                } else {
+                    controls[(index + 1) % controls.length].focus();
+                }
             } else if (e.key === 'ArrowLeft') {
                 showPrevImage();
             } else if (e.key === 'ArrowRight') {
