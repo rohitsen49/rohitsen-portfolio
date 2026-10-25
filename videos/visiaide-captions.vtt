@@ -1,0 +1,343 @@
+WEBVTT
+
+NOTE Captions for the VisiAide demo video. Speaker labels mark the narrator, the user's spoken questions, and the app's spoken answers.
+
+1
+00:00:00.000 --> 00:00:04.860
+But what if there was technology
+that could bridge that gap?
+
+2
+00:00:04.860 --> 00:00:11.004
+I wanted to share an AI-powered vision-based
+recognition app that I prototyped,
+
+3
+00:00:11.004 --> 00:00:16.760
+called VisiAide, designed to empower
+individuals with visual disabilities.
+
+4
+00:00:16.760 --> 00:00:22.778
+This app helps people with visual
+impairments to take a picture of an object,
+
+5
+00:00:22.778 --> 00:00:29.500
+ask questions about it by speaking, and then
+get an audio response to their questions.
+
+6
+00:00:29.500 --> 00:00:32.500
+Let's walk through three scenarios next.
+
+7
+00:00:35.320 --> 00:00:43.234
+A person with a visual impairment walks into a
+Macy's store, browsing for a new pair of jeans.
+
+8
+00:00:44.040 --> 00:00:50.391
+Though they can locate the jeans section,
+without the ability to easily see
+
+9
+00:00:50.391 --> 00:00:57.080
+labels or tags, it's often challenging
+to find the right style, size, or color.
+
+10
+00:00:57.080 --> 00:01:03.292
+To solve this problem, they simply take
+a picture of the label at the back of
+
+11
+00:01:03.292 --> 00:01:08.940
+the jeans and then ask the question,
+“Tell me more about these jeans.”
+
+12
+00:01:08.940 --> 00:01:16.426
+The app describes the product via audio and
+also tells them the waist and inseam length.
+
+13
+00:01:17.280 --> 00:01:23.080
+Whether they ask about the fabric,
+care instructions, or available colors,
+
+14
+00:01:23.080 --> 00:01:28.879
+VisiAide delivers the answers, making
+the shopping experience seamless and
+
+15
+00:01:28.879 --> 00:01:30.760
+empowering for the user.
+
+16
+00:01:30.760 --> 00:01:35.640
+The app features two main
+buttons: Camera and Speak.
+
+17
+00:01:35.640 --> 00:01:39.859
+The Camera button opens the camera,
+allowing the user to take a photo of the
+
+18
+00:01:39.859 --> 00:01:41.080
+item they are viewing.
+
+19
+00:01:41.080 --> 00:01:46.720
+The Speak button enables the user
+to ask a question about the image.
+
+20
+00:01:46.720 --> 00:01:52.748
+Both the photo and the question are
+then sent to OpenAI, which processes the
+
+21
+00:01:52.748 --> 00:01:56.000
+input and returns a response to the user.
+
+22
+00:02:11.500 --> 00:02:13.750
+[User] Tell me more
+information about these jeans.
+
+23
+00:02:17.250 --> 00:02:19.250
+[VisiAide] Thinking about your question.
+
+24
+00:02:22.000 --> 00:02:26.760
+The jeans you're looking at are
+Levi Strauss & Co. 505 style jeans.
+
+25
+00:02:26.760 --> 00:02:28.480
+Here are some details about them.
+
+26
+00:02:28.480 --> 00:02:33.288
+1. Model: the 505 is a classic fit
+with a straight leg, known for its
+
+27
+00:02:33.288 --> 00:02:34.960
+versatility and comfort.
+
+28
+00:02:34.960 --> 00:02:42.720
+2. Size: the tag indicates a waist size of 32 inches
+(W32) and an inseam length of 30 inches (L30).
+
+29
+00:02:42.720 --> 00:02:48.164
+3. History: the 505 jeans were first
+introduced in the 1960s and have since
+
+30
+00:02:48.164 --> 00:02:50.560
+become a staple in denim fashion.
+
+31
+00:02:50.560 --> 00:02:56.280
+They were created to provide an alternative
+to the 501 model, offering a more relaxed fit.
+
+32
+00:02:56.280 --> 00:03:01.203
+4. Material: typically made from cotton
+denim, the 505 jeans are known for their
+
+33
+00:03:01.203 --> 00:03:06.680
+durability and comfort, often including a
+small percentage of elastane for added stretch.
+
+34
+00:03:06.680 --> 00:03:11.401
+5. Design features: they generally feature
+a zip fly, five-pocket styling, and
+
+35
+00:03:11.401 --> 00:03:13.640
+the iconic leather patch on the back.
+
+36
+00:03:13.640 --> 00:03:18.731
+Overall, the 505 model is celebrated
+for its classic American style and
+
+37
+00:03:18.731 --> 00:03:21.240
+adaptability for various occasions.
+
+38
+00:03:23.000 --> 00:03:29.351
+[Narrator] A person with a visual impairment
+is shopping at a grocery store and picks up a
+
+39
+00:03:29.351 --> 00:03:31.280
+pack of brownie brittle.
+
+40
+00:03:31.280 --> 00:03:38.024
+They want to know two key details: the
+expiry date, and whether it contains
+
+41
+00:03:38.024 --> 00:03:41.800
+peanuts, since they have a peanut allergy.
+
+42
+00:03:41.800 --> 00:03:48.029
+Using VisiAide, they take a picture
+of the package and ask, “What is the
+
+43
+00:03:48.029 --> 00:03:52.960
+expiration date?” to hear the
+expiry date of the product.
+
+44
+00:03:52.960 --> 00:03:59.480
+Once they hear this information, they also
+ask, “Does this item contain peanuts?”
+
+45
+00:03:59.480 --> 00:04:06.120
+They get the response indicating that the product
+was made in a factory that processes peanuts.
+
+46
+00:04:06.120 --> 00:04:12.072
+This quick, accessible interaction
+empowers them to shop groceries confidently
+
+47
+00:04:12.072 --> 00:04:17.948
+and independently, with vital information
+at their fingertips, making allergy
+
+48
+00:04:17.948 --> 00:04:21.000
+management and food safety much simpler.
+
+49
+00:04:37.500 --> 00:04:39.750
+[User] Does this item contain peanuts?
+
+50
+00:04:42.500 --> 00:04:49.700
+[VisiAide] Thinking about your question. Yes, the
+label indicates that the product is manufactured
+
+51
+00:04:49.700 --> 00:04:54.600
+on the same equipment that processes
+peanuts, so it may contain traces of peanuts.
+
+52
+00:04:54.600 --> 00:04:57.500
+It's essential to check this
+if you have a peanut allergy.
+
+53
+00:05:11.500 --> 00:05:13.750
+[User] What is the expiration
+date for this item?
+
+54
+00:05:17.000 --> 00:05:19.000
+[VisiAide] Thinking about your question.
+
+55
+00:05:21.750 --> 00:05:25.500
+The expiration date for
+the item is April 30, 2025.
+
+56
+00:05:46.750 --> 00:05:50.000
+[User] How many omega-3
+fatty acids are in this item?
+
+57
+00:05:53.360 --> 00:05:56.500
+[VisiAide] Thinking about your question.
+
+58
+00:05:57.720 --> 00:06:02.818
+The item contains a total of 230 milligrams
+of omega-3 fatty acids per serving,
+
+59
+00:06:02.818 --> 00:06:04.560
+which includes EPA and DHA.
+
+60
+00:06:04.560 --> 00:06:10.287
+Specifically, it lists: total omega-3
+fatty acids, 230 milligrams; EPA
+
+61
+00:06:10.287 --> 00:06:17.160
+(eicosapentaenoic acid), 140 milligrams;
+DHA (docosahexaenoic acid), 670 milligrams.
+
+62
+00:06:17.160 --> 00:06:20.898
+Make sure to check if there's any specific
+serving size or dosage mentioned on
+
+63
+00:06:20.898 --> 00:06:22.000
+the label for accuracy.
+
+64
+00:06:24.520 --> 00:06:29.728
+[Narrator] In conclusion, AI-based tools
+provide a wonderful opportunity to help
+
+65
+00:06:29.728 --> 00:06:32.520
+individuals with visual disabilities.
+
+66
+00:06:32.520 --> 00:06:38.820
+VisiAide is a prototype that uses the
+OpenAI GPT-4 model for advanced image
+
+67
+00:06:38.820 --> 00:06:45.204
+recognition, along with Android speech
+libraries, to demonstrate some of the
+
+68
+00:06:45.204 --> 00:06:49.320
+benefits to individuals
+with visual disabilities.
+
+69
+00:06:49.320 --> 00:06:56.293
+With its ability to interpret images and
+respond to user queries in a natural,
+
+70
+00:06:56.293 --> 00:07:03.444
+conversational manner, VisiAide not only
+enhances, say, the shopping experience,
+
+71
+00:07:03.444 --> 00:07:10.059
+but also fosters a sense of autonomy
+and security for those navigating the
+
+72
+00:07:10.059 --> 00:07:12.920
+challenges of visual impairment.

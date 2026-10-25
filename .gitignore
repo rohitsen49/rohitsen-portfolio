@@ -1,2 +1,5 @@
 # Local Netlify folder
 .netlify
+
+# Original full-size video (172 MB, over GitHub limit); the site uses videos/visiaide-demo.mp4
+/VisiAide Video.mp4

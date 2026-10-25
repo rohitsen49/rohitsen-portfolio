@@ -715,6 +715,66 @@ li {
     font-size: var(--font-size-sm);
 }
 
+.project-mini-video {
+    margin: 0 0 var(--spacing-sm);
+}
+
+.project-mini-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+    background: var(--color-dark-bg);
+}
+
+.project-mini-video figcaption {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+    margin-top: var(--spacing-xs);
+}
+
+.video-transcript {
+    margin-bottom: var(--spacing-sm);
+}
+
+.video-transcript summary {
+    display: flex;
+    align-items: center;
+    min-height: 44px; /* Touch target size */
+    color: var(--color-accent);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.video-transcript-body {
+    max-height: 24rem;
+    overflow-y: auto;
+    padding: var(--spacing-sm);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    background: var(--color-background-alt);
+}
+
+.video-transcript-body h5 {
+    font-size: var(--font-size-sm);
+    margin: var(--spacing-sm) 0 var(--spacing-xs);
+}
+
+.video-transcript-body h5:first-child {
+    margin-top: 0;
+}
+
+.video-transcript-body p {
+    margin-bottom: var(--spacing-xs);
+}
+
+.video-transcript-body .transcript-scene {
+    font-style: italic;
+}
+
 .project-mini-tags {
     display: flex;
     flex-wrap: wrap;
