@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case study: VisiAide, an Android app that uses GPT-4 to answer spoken questions about products for blind and low-vision users, by Rohit Sen.">
+  <title>VisiAide | Rohit Sen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+  <script src="lightbox.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="index.html"><span class="mark" aria-hidden="true">RS</span>Rohit Sen</a>
+      <ul class="pill-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="wrap crumbs">
+      <nav aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><span aria-current="page">VisiAide</span></li></ol></nav>
+    </div>
+
+    <section class="page-intro" aria-labelledby="page-heading">
+      <div class="wrap">
+        <p class="eyebrow">Working prototype · Presented at the American Foundation for the Blind</p>
+        <h1 id="page-heading">VisiAide</h1>
+        <p class="lead muted">Photo recognition for accessibility</p>
+        <p class="lead">An Android app that uses GPT-4 for real-time image recognition. Blind and low-vision users can ask spoken questions about a product, such as its expiration date, ingredients, or allergens.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="problem-heading">
+      <div class="wrap bento">
+        <div class="card s6">
+          <h2 id="problem-heading">The problem</h2>
+          <p>Blind and low-vision shoppers can't easily read labels on clothing, groceries, and supplements. That makes shopping slow, and risky for people with allergies.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <div class="wrap">
+        <h2 id="features-heading" class="section-title">Key features</h2>
+        <div class="bento">          <article class="card s6" aria-labelledby="f-photo">
+            <h3 id="f-photo">Take a photo</h3>
+            <p>Point the camera at a label or package and center it in the frame, then take the photo.</p>
+          </article>
+
+          <article class="card s6" aria-labelledby="f-ask">
+            <h3 id="f-ask">Ask by voice</h3>
+            <p>Tap Speak and ask a question, such as What is the expiration date? The answer is read aloud, and suggested questions help you start.</p>
+          </article>
+
+          <article class="card s6" aria-labelledby="f-allergy">
+            <h3 id="f-allergy">Allergy alerts</h3>
+            <p>When a label mentions allergens, VisiAide shows a clear warning, such as may contain peanuts, for example when the item is made on shared equipment.</p>
+          </article>
+</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="video-heading">
+      <div class="wrap">
+        <h2 id="video-heading" class="section-title">Demo video</h2>
+        <figure class="project-mini-video">
+    <video controls preload="metadata" poster="images/visiaide-video-poster.jpg" aria-label="VisiAide demo video">
+        <source src="videos/visiaide-demo.mp4" type="video/mp4">
+        <track kind="captions" src="videos/visiaide-captions.vtt" srclang="en" label="English" default>
+        <p>
+            Your browser can't play this video.
+            <a href="videos/visiaide-demo.mp4">Download the VisiAide demo video (MP4)</a>.
+        </p>
+    </video>
+    <figcaption>VisiAide demo video (7 min 14 s)</figcaption>
+</figure>
+<details class="video-transcript">
+    <summary>Read the VisiAide video transcript</summary>
+    <div class="video-transcript-body" tabindex="0" role="region" aria-label="VisiAide video transcript">
+        <h4>Introduction</h4>
+        <p class="transcript-scene">[On screen: the VisiAide logo.]</p>
+        <p><strong>Narrator:</strong> But what if there was technology that could bridge that gap? I wanted to share an AI-powered vision-based recognition app that I prototyped, called VisiAide, designed to empower individuals with visual disabilities. This app helps people with visual impairments to take a picture of an object, ask questions about it by speaking, and then get an audio response to their questions. Let's walk through three scenarios next.</p>
+        <h4>Scenario 1: Shopping for jeans</h4>
+        <p class="transcript-scene">[On screen: a Macy's storefront, then a screen recording of the app. The app has two buttons, Camera and Speak. The user photographs the leather label on a pair of Levi's jeans and asks a question by voice.]</p>
+        <p><strong>Narrator:</strong> A person with a visual impairment walks into a Macy's store, browsing for a new pair of jeans. Though they can locate the jeans section, without the ability to easily see labels or tags, it's often challenging to find the right style, size, or color. To solve this problem, they simply take a picture of the label at the back of the jeans and then ask the question, “Tell me more about these jeans.” The app describes the product via audio and also tells them the waist and inseam length. Whether they ask about the fabric, care instructions, or available colors, VisiAide delivers the answers, making the shopping experience seamless and empowering for the user. The app features two main buttons: Camera and Speak. The Camera button opens the camera, allowing the user to take a photo of the item they are viewing. The Speak button enables the user to ask a question about the image. Both the photo and the question are then sent to OpenAI, which processes the input and returns a response to the user.</p>
+        <p><strong>User:</strong> Tell me more information about these jeans.</p>
+        <p><strong>VisiAide:</strong> Thinking about your question. The jeans you're looking at are Levi Strauss &amp; Co. 505 style jeans. Here are some details about them. 1. Model: the 505 is a classic fit with a straight leg, known for its versatility and comfort. 2. Size: the tag indicates a waist size of 32 inches (W32) and an inseam length of 30 inches (L30). 3. History: the 505 jeans were first introduced in the 1960s and have since become a staple in denim fashion. They were created to provide an alternative to the 501 model, offering a more relaxed fit. 4. Material: typically made from cotton denim, the 505 jeans are known for their durability and comfort, often including a small percentage of elastane for added stretch. 5. Design features: they generally feature a zip fly, five-pocket styling, and the iconic leather patch on the back. Overall, the 505 model is celebrated for its classic American style and adaptability for various occasions.</p>
+        <h4>Scenario 2: Checking a grocery item for allergens</h4>
+        <p class="transcript-scene">[On screen: a supermarket aisle, then a screen recording of the user photographing the back of a brownie brittle package and asking two questions by voice.]</p>
+        <p><strong>Narrator:</strong> A person with a visual impairment is shopping at a grocery store and picks up a pack of brownie brittle. They want to know two key details: the expiry date, and whether it contains peanuts, since they have a peanut allergy. Using VisiAide, they take a picture of the package and ask, “What is the expiration date?” to hear the expiry date of the product. Once they hear this information, they also ask, “Does this item contain peanuts?” They get the response indicating that the product was made in a factory that processes peanuts. This quick, accessible interaction empowers them to shop groceries confidently and independently, with vital information at their fingertips, making allergy management and food safety much simpler.</p>
+        <p><strong>User:</strong> Does this item contain peanuts?</p>
+        <p><strong>VisiAide:</strong> Thinking about your question. Yes, the label indicates that the product is manufactured on the same equipment that processes peanuts, so it may contain traces of peanuts. It's essential to check this if you have a peanut allergy.</p>
+        <p><strong>User:</strong> What is the expiration date for this item?</p>
+        <p><strong>VisiAide:</strong> Thinking about your question. The expiration date for the item is April 30, 2025.</p>
+        <h4>Scenario 3: Reading a supplement label</h4>
+        <p class="transcript-scene">[On screen: a screen recording of the user photographing the Supplement Facts label on a supplement bottle and asking a question by voice.]</p>
+        <p><strong>User:</strong> How many omega-3 fatty acids are in this item?</p>
+        <p><strong>VisiAide:</strong> Thinking about your question. The item contains a total of 230 milligrams of omega-3 fatty acids per serving, which includes EPA and DHA. Specifically, it lists: total omega-3 fatty acids, 230 milligrams; EPA (eicosapentaenoic acid), 140 milligrams; DHA (docosahexaenoic acid), 670 milligrams. Make sure to check if there's any specific serving size or dosage mentioned on the label for accuracy.</p>
+        <h4>Conclusion</h4>
+        <p class="transcript-scene">[On screen: an OpenAI GPT-4 graphic.]</p>
+        <p><strong>Narrator:</strong> In conclusion, AI-based tools provide a wonderful opportunity to help individuals with visual disabilities. VisiAide is a prototype that uses the OpenAI GPT-4 model for advanced image recognition, along with Android speech libraries, to demonstrate some of the benefits to individuals with visual disabilities. With its ability to interpret images and respond to user queries in a natural, conversational manner, VisiAide not only enhances, say, the shopping experience, but also fosters a sense of autonomy and security for those navigating the challenges of visual impairment.</p>
+    </div>
+</details>
+      </div>
+    </section>
+
+    <section aria-labelledby="app-heading">
+      <div class="wrap">
+        <h2 id="app-heading">The app in use</h2>
+        <p class="muted section-title">Screenshots from the working prototype, in the order a user moves through them. Each screenshot has a full text description for screen reader users.</p>
+        <div class="shots">
+          <figure class="shot-portrait"><img src="images/visiaide-app/visiaide-1-take-photo.png" alt="Phone camera app in portrait view framing a Levi Strauss 505 jeans label that shows W 32 L 30, with the shutter button at the bottom" loading="lazy"><figcaption>1. Take a photo with the phone camera</figcaption></figure>
+          <figure class="shot-portrait"><img src="images/visiaide-app/visiaide-2-start.png" alt="VisiAide start screen on an Android phone with two buttons across the top, Camera and Speak, above an empty dark screen" loading="lazy"><figcaption>2. Start with Camera or Speak</figcaption></figure>
+          <figure class="shot-portrait"><img src="images/visiaide-app/visiaide-3-speak.png" alt="Google speech prompt over the VisiAide screen that says Hi, say a phrase in English (United States), with the Levi's label photo faintly behind it" loading="lazy"><figcaption>3. Speak the question</figcaption></figure>
+          <figure class="shot-portrait"><img src="images/visiaide-app/visiaide-4-question.png" alt="Google speech prompt showing the recognized question, tell me more information about these jeans, with a green check mark" loading="lazy"><figcaption>4. The question is recognized</figcaption></figure>
+          <figure class="shot-portrait"><img src="images/visiaide-app/visiaide-5-thinking.png" alt="VisiAide screen with the Levi's 505 label photo and a status message that says Thinking about your question" loading="lazy"><figcaption>5. VisiAide works out an answer</figcaption></figure>
+          <figure class="shot-portrait"><img src="images/visiaide-app/visiaide-6-answer.png" alt="VisiAide screen showing the photo of the Levi's 505 jeans label, with Camera and Speak buttons at the top, after the answer" loading="lazy"><figcaption>6. The answer is read aloud</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="wire-heading">
+      <div class="wrap">
+        <h2 id="wire-heading">Wireframes</h2>
+        <p class="muted section-title">Each wireframe has a full text description for screen reader users.</p>
+        <h3 class="older-heading">Tablet</h3>
+        <div class="shots">
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VisiAideHomeTablet.png" alt="VisiAide home screen on a tablet with the headline Point at it. Ask about it. Hear the answer, a Take a photo button, and a Recent answers list for Levi's 505 jeans and Brownie brittle, each with a Replay button." loading="lazy"><figcaption>Home</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VisiAideTabletCameraView.png" alt="VisiAide camera view on a tablet with the prompt Center the label in the frame, yellow corner guides, and a Take photo button." loading="lazy"><figcaption>Camera</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VisiAideTabletAskView.png" alt="VisiAide ask screen on a tablet with a Photo saved preview, a large microphone button for Ask your question, and three suggested questions: Tell me more about this, What is the expiration date, and Does this contain peanuts." loading="lazy"><figcaption>Ask a question</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VisiAideTabletAnswerQuestion.png" alt="VisiAide answer screen on a tablet with a yellow allergy alert that the product may contain peanuts, the written answer, and Read aloud, Stop, and Ask again buttons." loading="lazy"><figcaption>Answer and allergy alert</figcaption></figure>
+        </div>
+
+        <h3 class="older-heading">Mobile</h3>
+        <div class="shots shots-4">
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VisiAideHome.png" alt="VisiAide mobile home screen with the headline Point at it, a Take a photo button, and a Last answer card for Levi's 505 jeans with a Replay answer button." loading="lazy"><figcaption>Home</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VisiAideCameraView.png" alt="VisiAide mobile camera screen with the prompt Center the label in the frame, yellow corner guides, and a yellow shutter button." loading="lazy"><figcaption>Camera</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VisiAideAskQuestion.png" alt="VisiAide mobile ask screen with Photo saved, a large microphone button for Ask your question, and suggested questions about the expiration date and peanuts." loading="lazy"><figcaption>Ask a question</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VisiAideAnswerQuestion.png" alt="VisiAide mobile answer screen for the question Does this item contain peanuts, with an allergy alert that the product may contain peanuts, the answer, and Read aloud, Stop, and Ask again buttons." loading="lazy"><figcaption>Answer and allergy alert</figcaption></figure>
+        </div>
+
+      </div>
+    </section>
+
+    <section aria-labelledby="more-heading">
+      <div class="wrap">
+        <div class="card cta">
+          <div>
+            <h2 id="more-heading">More projects</h2>
+            <p>See the other projects, including MediShield Cybersecurity and ReadEase.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-ghost" href="projects.html">Back to all projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="settings">
+        <div class="settings-group" role="group" aria-labelledby="theme-label">
+          <p class="settings-label" id="theme-label">Color theme</p>
+          <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+          <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          <button type="button" data-set-theme="contrast" aria-pressed="false">High contrast</button>
+        </div>
+        <div class="settings-group" role="group" aria-labelledby="text-label">
+          <p class="settings-label" id="text-label">Text size</p>
+          <button type="button" data-set-text="standard" aria-pressed="true">Standard</button>
+          <button type="button" data-set-text="large" aria-pressed="false">Large</button>
+        </div>
+      </div>
+      <nav aria-label="Site map">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Rohit Sen. Built toward <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.2 AAA. Conformance is under review until audited.</p>
+    </div>
+  </footer>
+</body>
+</html>

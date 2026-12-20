@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case study: EqualPlace, an AI-powered Android app that helps people find and compare accessible venues, by Rohit Sen.">
+  <title>EqualPlace | Rohit Sen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+  <script src="lightbox.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="index.html"><span class="mark" aria-hidden="true">RS</span>Rohit Sen</a>
+      <ul class="pill-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="wrap crumbs">
+      <nav aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><span aria-current="page">EqualPlace</span></li></ol></nav>
+    </div>
+
+    <section class="page-intro" aria-labelledby="page-heading">
+      <div class="wrap">
+        <p class="eyebrow">Working prototype · Presented at the American Association of People with Disabilities</p>
+        <h1 id="page-heading">EqualPlace</h1>
+        <p class="lead muted">Campus accessibility finder</p>
+        <p class="lead">An AI-powered Android app written in Kotlin that helps students and visitors find and compare accessible venues, so they can get around independently.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="problem-heading">
+      <div class="wrap bento">
+        <div class="card s6">
+          <h2 id="problem-heading">The problem</h2>
+          <p>Students and visitors with disabilities struggle to find reliable accessibility information about event venues and campus buildings. Without it, it is hard to plan a visit with confidence.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <div class="wrap">
+        <h2 id="features-heading" class="section-title">Key features</h2>
+        <div class="bento">          <article class="card s6" aria-labelledby="f-search">
+            <h3 id="f-search">Search by city</h3>
+            <p>Type a city or area to see its venues. Filter the results by minimum rating, by whether a contact is listed, or by features such as a step-free entrance, a hearing loop, or ASL interpreters.</p>
+          </article>
+
+          <article class="card s6" aria-labelledby="f-ratings">
+            <h3 id="f-ratings">Star ratings for accessibility</h3>
+            <p>Each venue gets 1 to 5 stars that show how accessible it is, from 1 star for a basic ADA compliance statement to 5 stars for exceptional detail. Each rating also shows a word, such as Exceptional or Comprehensive.</p>
+          </article>
+
+          <article class="card s6" aria-labelledby="f-profile">
+            <h3 id="f-profile">Venue profiles</h3>
+            <p>Each venue shows its accessibility details, address, and call, email, and website links. On mobile, a Get directions button opens the address.</p>
+          </article>
+</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="video-heading">
+      <div class="wrap">
+        <h2 id="video-heading" class="section-title">Demo video</h2>
+        <figure class="project-mini-video">
+    <video controls preload="metadata" poster="images/equalplace-video-poster.jpg" aria-label="EqualPlace demo video">
+        <source src="videos/equalplace-demo.mp4" type="video/mp4">
+        <track kind="captions" src="videos/equalplace-captions.vtt" srclang="en" label="English" default>
+        <p>
+            Your browser can't play this video.
+            <a href="videos/equalplace-demo.mp4">Download the EqualPlace demo video (MP4)</a>.
+        </p>
+    </video>
+    <figcaption>EqualPlace demo video (3 min 21 s)</figcaption>
+</figure>
+<details class="video-transcript">
+    <summary>Read the EqualPlace video transcript</summary>
+    <div class="video-transcript-body" tabindex="0" role="region" aria-label="EqualPlace video transcript">
+        <h4>Introduction</h4>
+        <p class="transcript-scene">[On screen: a photo of a student on campus looking confused while holding a note, then the EqualPlace logo, a wheelchair user in front of a building.]</p>
+        <p><strong>Narrator:</strong> Navigating a bustling college campus can be challenging enough, but finding accessible classrooms, event venues, or student services with reliable information—that can feel almost impossible. Introducing EqualPlace, the essential app for a more accessible college experience. Designed to empower students, faculty, and visitors, EqualPlace helps you find and navigate accessible facilities and events right on campus.</p>
+        <h4>Searching for a campus</h4>
+        <p class="transcript-scene">[On screen: the app's home screen with a search field, where the user types Seattle University over a photo of the campus, and a “Learn more about ratings” link.]</p>
+        <p><strong>Narrator:</strong> Our intuitive home screen makes finding specific campus venues simple. Just type in the name of the university you're interested in. For example, Seattle University, and EqualPlace will bring up all relevant accessible locations on that campus. You can also quickly learn how our unique rating system works right from the screen.</p>
+        <h4>The rating system</h4>
+        <p class="transcript-scene">[On screen: the Accessibility Rating System screen, which lists one to five stars with a description of each level.]</p>
+        <p><strong>Narrator:</strong> EqualPlace uses a comprehensive five-star rating system tailored to campus accessibility. Five stars indicates exceptional, highly detailed accessibility information for campus facilities, covering mobility, sensory, and cognitive needs, with proactive support from campus disability services. Four stars means comprehensive details on pathways, building access, and common accommodations like accessible restrooms and dedicated support contacts. Three stars provides a dedicated accessibility page with general features, but might be missing specifics for all sensory needs or specialized assistance. Two stars mentions a few general accessible features like ramps or elevators, but lacks specific details on a dedicated accessibility page. One star denotes basic university ADA compliance, with very few or no specific details about features. This system empowers students and staff to choose campus spaces that best meet their specific access requirements.</p>
+        <h4>Browsing venues</h4>
+        <p class="transcript-scene">[On screen: a list of Seattle University venues with their star ratings, including Lemieux Library and McGoldrick Learning Commons, the Connolly Center, the Student Center, Campion Hall, the Admissions Office, the Pigott Building and the University Services Building. The user opens Lemieux Library.]</p>
+        <p><strong>Narrator:</strong> After your search, EqualPlace provides a clear list of campus venues. Each listing instantly shows its accessibility rating, allowing you to quickly identify the most suitable options. Let's explore the Lemieux Library.</p>
+        <h4>Venue details</h4>
+        <p class="transcript-scene">[On screen: the Lemieux Library and McGoldrick Learning Commons profile, with the address 901 12th Ave, Seattle, WA 98122; accessibility details covering elevators, accessible restrooms, adjustable workstations, assistive technology, service animals and staff assistance; an email address, phone number and website; and a rating of four out of five stars.]</p>
+        <p><strong>Narrator:</strong> Here you would find a complete accessibility profile for the Lemieux Library. You see the exact email address and crucial details. Direct phone and email contacts are provided for specific accommodations. We also link the original website for the most up-to-date information, and also include the rating.</p>
+        <h4>Closing</h4>
+        <p class="transcript-scene">[On screen: the EqualPlace logo.]</p>
+        <p><strong>Narrator:</strong> EqualPlace is dedicated to fostering a truly inclusive campus environment. We believe that dedicated, transparent accessibility information is fundamental to make higher education accessible for everyone.</p>
+    </div>
+</details>
+      </div>
+    </section>
+
+    <section aria-labelledby="app-heading">
+      <div class="wrap">
+        <h2 id="app-heading">The app in use</h2>
+        <p class="muted section-title">Screenshots from the working prototype, in the order a user moves through them. Each screenshot has a full text description for screen reader users.</p>
+        <div class="shots">
+          <figure class="shot-portrait"><img src="images/equalplace-app/equalplace-1-home.png" alt="EqualPlace home screen on an Android phone showing a Seattle University photo, a Seattle University search field, and a Learn more about ratings link" loading="lazy"><figcaption>1. Search a city or campus</figcaption></figure>
+          <figure class="shot-portrait"><img src="images/equalplace-app/equalplace-2-analyzing.png" alt="EqualPlace results screen with Rating and Venue column headings and a spinner, with the message Analyzing event locations and accessibility information" loading="lazy"><figcaption>2. Results load</figcaption></figure>
+          <figure class="shot-portrait"><img src="images/equalplace-app/equalplace-3-venue-list.png" alt="EqualPlace venue list with Rating and Venue columns, showing star ratings for Lemieux Library and McGoldrick Learning Commons, Connolly Center for University Life, Seattle University Student Union Building, Campion Hall, Admissions Office, Pigott Building, and University Services Building" loading="lazy"><figcaption>3. Venues listed with star ratings</figcaption></figure>
+          <figure class="shot-portrait"><img src="images/equalplace-app/equalplace-4-venue-details.png" alt="EqualPlace venue details for Lemieux Library and McGoldrick Learning Commons, with a building photo, the address, a Details paragraph on elevators, restrooms, workstations, and assistive technology, and an email address" loading="lazy"><figcaption>4. Venue details</figcaption></figure>
+          <figure class="shot-portrait"><img src="images/equalplace-app/equalplace-5-venue-rating.png" alt="EqualPlace venue details for Lemieux Library and McGoldrick Learning Commons, with address, details, email, phone, website, and a four-star rating" loading="lazy"><figcaption>5. Contact details and rating</figcaption></figure>
+          <figure class="shot-portrait"><img src="images/equalplace-app/equalplace-6-ratings-guide.png" alt="EqualPlace Accessibility Rating System screen on a dark background, listing the 5-star to 1-star levels with a description of each" loading="lazy"><figcaption>6. What each rating means</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="wire-heading">
+      <div class="wrap">
+        <h2 id="wire-heading">Wireframes</h2>
+        <p class="muted section-title">Each wireframe has a full text description for screen reader users.</p>
+        <h3 class="older-heading">Desktop</h3>
+        <div class="shots">
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/EqualPlaceDesktopHomePage.png" alt="EqualPlace home page with the headline Find event venues you can get into, a city or area search field with a Search venues button, recent searches for Seattle, Redmond, and Bellevue, and five rating levels that explain how ratings work." loading="lazy"><figcaption>Home</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/EqualPlaceDesktopResultsPage.png" alt="EqualPlace results on a desktop screen. Filters for minimum rating, listed contact, and mentions are on the left. A list of 8 venues in Seattle with star ratings is in the middle. Lakeview Commons details, with accessibility details, phone, and email, are on the right." loading="lazy"><figcaption>Results and venue details</figcaption></figure>
+        </div>
+
+        <h3 class="older-heading">Tablet</h3>
+        <div class="shots">
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/ResultsPageEqualPlaceTablet.png" alt="EqualPlace results on a tablet in two columns. The venue list is on the left and the Lakeview Commons details are on the right, with Call, Email, and Website buttons and an accessibility details box." loading="lazy"><figcaption>Results and venue details</figcaption></figure>
+        </div>
+
+        <h3 class="older-heading">Mobile</h3>
+        <div class="shots shots-4">
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/MobileViewEqualPlace.png" alt="EqualPlace mobile home screen with the city search field, a Search venues button, and a How ratings work card with two example ratings and a See all five ratings link." loading="lazy"><figcaption>Home</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/MobileViewEqualPlaceResults.png" alt="EqualPlace mobile results for Seattle with filter chips for All ratings, 4 stars and up, and Has phone, and venue cards for Lakeview Commons rated 5 of 5, Summit Ballroom rated 4 of 5, Riverside Arts Hall rated 3 of 5, and North Field Pavilion." loading="lazy"><figcaption>Venue list</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/MobileViewEqualPlaceVenue.png" alt="EqualPlace mobile venue screen for Lakeview Commons with Call, Email, and Website buttons, accessibility details, address, phone, email, and a Get directions button." loading="lazy"><figcaption>Venue details</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/RohitSenEqualPlaceMobileRatings.png" alt="EqualPlace mobile How ratings work screen listing the five levels, from 5 of 5 Exceptional to 1 of 5 Basic statement, each with stars and a short description." loading="lazy"><figcaption>How ratings work</figcaption></figure>
+        </div>
+
+      </div>
+    </section>
+
+    <section aria-labelledby="more-heading">
+      <div class="wrap">
+        <div class="card cta">
+          <div>
+            <h2 id="more-heading">More projects</h2>
+            <p>See the other projects, including MediShield Cybersecurity and ReadEase.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-ghost" href="projects.html">Back to all projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="settings">
+        <div class="settings-group" role="group" aria-labelledby="theme-label">
+          <p class="settings-label" id="theme-label">Color theme</p>
+          <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+          <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          <button type="button" data-set-theme="contrast" aria-pressed="false">High contrast</button>
+        </div>
+        <div class="settings-group" role="group" aria-labelledby="text-label">
+          <p class="settings-label" id="text-label">Text size</p>
+          <button type="button" data-set-text="standard" aria-pressed="true">Standard</button>
+          <button type="button" data-set-text="large" aria-pressed="false">Large</button>
+        </div>
+      </div>
+      <nav aria-label="Site map">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Rohit Sen. Built toward <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.2 AAA. Conformance is under review until audited.</p>
+    </div>
+  </footer>
+</body>
+</html>

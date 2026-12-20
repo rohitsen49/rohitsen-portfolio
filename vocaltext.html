@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case study: VocalText, a GPT-4 powered app that makes audio summaries of web pages for blind and low-vision users, by Rohit Sen.">
+  <title>VocalText | Rohit Sen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+  <script src="lightbox.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="index.html"><span class="mark" aria-hidden="true">RS</span>Rohit Sen</a>
+      <ul class="pill-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="wrap crumbs">
+      <nav aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><span aria-current="page">VocalText</span></li></ol></nav>
+    </div>
+
+    <section class="page-intro" aria-labelledby="page-heading">
+      <div class="wrap">
+        <p class="eyebrow">Working prototype · Presented at the American Foundation for the Blind</p>
+        <h1 id="page-heading">VocalText</h1>
+        <p class="lead muted">Audio summarization tool</p>
+        <p class="lead">A GPT-4 powered app that generates audio summaries of web content, so blind and low-vision users rely less on a screen reader to get through a page.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="problem-heading">
+      <div class="wrap bento">
+        <div class="card s6">
+          <h2 id="problem-heading">The problem</h2>
+          <p>Blind and low-vision users spend a lot of time getting through web pages with a screen reader. VocalText gives them a short audio summary, so they can decide what to read in full.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <div class="wrap">
+        <h2 id="features-heading" class="section-title">Key features</h2>
+        <div class="bento">          <article class="card s6" aria-labelledby="f-length">
+            <h3 id="f-length">Summaries of your choice</h3>
+            <p>Choose a summary of about 100, 200, or 300 words, depending on how much detail you need.</p>
+          </article>
+
+          <article class="card s6" aria-labelledby="f-read">
+            <h3 id="f-read">Read aloud, your way</h3>
+            <p>The summary can start reading aloud automatically. Users can pause, start over, and change the speed.</p>
+          </article>
+
+          <article class="card s6" aria-labelledby="f-settings">
+            <h3 id="f-settings">Settings for comfort</h3>
+            <p>Voice, voice speed, text size, and high-contrast colors can all be adjusted. The reading view highlights the paragraph being read.</p>
+          </article>
+</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="wire-heading">
+      <div class="wrap">
+        <h2 id="wire-heading">Wireframes</h2>
+        <p class="muted section-title">Each wireframe has a full text description for screen reader users.</p>
+        <h3 class="older-heading">Desktop</h3>
+        <div class="shots">
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VocalTextDesktopSettings.png" alt="VocalText settings on a desktop screen with a left menu for Browse and Settings. The Summaries options show summary length set to about 200 words, start reading aloud automatically checked, and voice and voice speed controls below." loading="lazy"><figcaption>Desktop settings</figcaption></figure>
+        </div>
+
+        <h3 class="older-heading">Tablet</h3>
+        <div class="shots">
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VocalTextTabletSettings.png" alt="VocalText settings on a tablet with a left menu for Summaries, Voice, Text and display, Browsing, Keyboard shortcuts, and Privacy and data. Summary length is set to about 200 words." loading="lazy"><figcaption>Tablet settings</figcaption></figure>
+        </div>
+
+        <h3 class="older-heading">Mobile</h3>
+        <div class="shots shots-4">
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VocalTxtMainPage.png" alt="VocalText start screen with a web page address field, a Summarize and read aloud button, a Go to address button, and a Current page panel for Example Domain." loading="lazy"><figcaption>Start screen</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VocalTxtLoadingPage.png" alt="VocalText summarizing screen for https://www.example.com with a progress bar and three steps: opening the page is done, reading the text is in progress, and writing the summary is waiting." loading="lazy"><figcaption>Summarizing</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VocalTextMobileHearingSummary.png" alt="VocalText summary screen for example.com, about 200 words, showing reading paragraph 2 of 4 with that paragraph highlighted, and Pause, Start over, and speed controls." loading="lazy"><figcaption>Summary and playback</figcaption></figure>
+          <figure><img src="images/VocalTxt-EqualPlace-VisiAide-redesignedwireframes/VocalTxtSettingsFirstPart.png" alt="VocalText mobile settings with Summary length, Voice speed, and Text size options, Large selected, and a Save settings button." loading="lazy"><figcaption>Settings</figcaption></figure>
+        </div>
+
+      </div>
+    </section>
+
+    <section aria-labelledby="more-heading">
+      <div class="wrap">
+        <div class="card cta">
+          <div>
+            <h2 id="more-heading">More projects</h2>
+            <p>See the other projects, including MediShield Cybersecurity and ReadEase.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-ghost" href="projects.html">Back to all projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="settings">
+        <div class="settings-group" role="group" aria-labelledby="theme-label">
+          <p class="settings-label" id="theme-label">Color theme</p>
+          <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+          <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          <button type="button" data-set-theme="contrast" aria-pressed="false">High contrast</button>
+        </div>
+        <div class="settings-group" role="group" aria-labelledby="text-label">
+          <p class="settings-label" id="text-label">Text size</p>
+          <button type="button" data-set-text="standard" aria-pressed="true">Standard</button>
+          <button type="button" data-set-text="large" aria-pressed="false">Large</button>
+        </div>
+      </div>
+      <nav aria-label="Site map">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Rohit Sen. Built toward <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.2 AAA. Conformance is under review until audited.</p>
+    </div>
+  </footer>
+</body>
+</html>

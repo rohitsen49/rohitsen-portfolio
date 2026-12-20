@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rohit Sen - UX Designer and Accessibility Specialist. Creating inclusive digital experiences through accessible design.">
+    <title>Rohit Sen | UX Designer & Accessibility Specialist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <a href="#" class="nav-logo" aria-label="Rohit Sen - Home">RS</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+        <ul class="mobile-nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-content">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 id="hero-heading">Rohit Sen</h1>
+                <p class="hero-title"><abbr title="User Experience">UX</abbr> Designer & Accessibility Specialist</p>
+                <p class="hero-description">
+                    I design inclusive digital experiences that work for everyone.
+                    With expertise in <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> compliance, assistive technologies, and user-centered design,
+                    I bridge the gap between accessibility requirements and beautiful, functional interfaces.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section" aria-labelledby="about-heading">
+            <div class="container">
+                <h2 id="about-heading">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            I'm a Computer Science student at Seattle University with a passion for creating
+                            technology that's accessible to all. My work focuses on the intersection of
+                            UX design, frontend development, and digital accessibility.
+                        </p>
+                        <p>
+                            Through internships at organizations like the American Foundation for the Blind,
+                            Bocoup (partnered with <abbr title="American Association of People with Disabilities">AAPD</abbr>), and my freelance consulting work, I've developed
+                            deep expertise in WCAG standards, assistive technology testing, and inclusive
+                            design principles.
+                        </p>
+                        <p>
+                            I believe that accessibility isn't an afterthought—it's a fundamental aspect
+                            of good design that benefits everyone.
+                        </p>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3>Design</h3>
+                            <ul>
+                                <li>User Research</li>
+                                <li>Wireframing</li>
+                                <li>Prototyping</li>
+                                <li>Information Architecture</li>
+                                <li>Interaction Design</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Accessibility</h3>
+                            <ul>
+                                <li>WCAG 2.1 (AA/AAA)</li>
+                                <li><abbr title="NonVisual Desktop Access">NVDA</abbr> &amp; VoiceOver</li>
+                                <li>TalkBack</li>
+                                <li>Accessibility Auditing</li>
+                                <li>Inclusive Design</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Development</h3>
+                            <ul>
+                                <li>React</li>
+                                <li>JavaScript</li>
+                                <li>Kotlin</li>
+                                <li>Python</li>
+                                <li><abbr title="Accessible Rich Internet Applications">ARIA</abbr> Implementation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section" aria-labelledby="projects-heading">
+            <div class="container">
+                <h2 id="projects-heading">Featured Projects</h2>
+                <p class="section-intro">
+                    A selection of UX design and accessibility work demonstrating my approach
+                    to creating inclusive, user-centered digital experiences.
+                </p>
+
+                <!-- Project 1: Medishield -->
+                <article class="project-card" aria-labelledby="project-medishield">
+                    <div class="project-images project-images-top">
+                        <div class="project-image-grid medishield-grid medishield-web-grid">
+                            <figure>
+                                <img src="images/medishield-dashboard.png" alt="MediShield dashboard welcoming the analyst with summary cards for 3 active clients, 6 active engagements, 23 open findings, and 0 pending approvals, a Recent Findings table with client, risk, and status columns, an AI Monitoring panel with top alerts and Review the draft and Start a tabletop buttons, and an Open Findings by Risk Level chart" loading="lazy">
+                                <figcaption>Dashboard</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-incident-manager.png" alt="MediShield Incident Manager command center showing a remote incident support notice, an active critical ransomware incident on the EHR and backup servers with an End Incident button, a system status bar with EHR, Backup, Email, Patient Portal, and Firewall systems and 1,200 patient records at risk with 2 of 5 systems down, an incident timeline with the options considered, who decided, why, and the outcome, and a team response tracker listing each responder's role and status" loading="lazy">
+                                <figcaption>Incident Manager</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-tabletop.png" alt="MediShield Tabletop Exercises page with sidebar navigation, a simulated clinic waiting room scene, an In Progress Ransomware on the EHR session, a scenario library card for Ransomware on the EHR rated Intermediate at about 60 minutes with 5 roles, a Run This Exercise button, and an Add Custom Exercise button" loading="lazy">
+                                <figcaption>Tabletop Exercises</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Freelance Consulting</span>
+                        <h3 id="project-medishield">MediShield Cybersecurity</h3>
+                        <p class="project-role">Enterprise Feature Lead, UX Design & Accessibility</p>
+                        <p class="project-description">
+                            Led the creation of the enterprise incident-readiness features for a healthcare
+                            cybersecurity platform, alongside the UX design and accessibility work behind its
+                            redesigned interface. Together the features take a clinic team from rehearsing a
+                            breach, to briefing the board on the results, to running a live response.
+                        </p>
+                        <div class="project-highlights">
+                            <h4>Tabletop Exercises (Enterprise) — Feature Lead</h4>
+                            <ul>
+                                <li>Unlimited incident response simulations built for a quarterly cadence, with no per-exercise fee</li>
+                                <li>AI-orchestrated scenarios in which the team role-plays an incident with an AI Incident Manager</li>
+                                <li>Scenario library plus custom exercises, each with a difficulty level, estimated duration, and learning objectives, such as the 60-minute Ransomware on the <abbr title="electronic health record">EHR</abbr> scenario</li>
+                                <li>Role assignment for every seat at the table: IT / Security Lead, Privacy &amp; Compliance Officer, Clinical Operations Lead, Communications Lead, and Executive Sponsor</li>
+                                <li>Sessions can be linked to a client engagement so each run is recorded against its Incident Readiness milestone</li>
+                                <li>Synthetic training scenarios with an in-product reminder never to paste real <abbr title="protected health information">PHI</abbr></li>
+                                <li>Gives teams proof of readiness for regulators and boards as <abbr title="Health Insurance Portability and Accountability Act">HIPAA</abbr> compliance evidence</li>
+                            </ul>
+                        </div>
+                        <div class="project-highlights">
+                            <h4>Board Meeting Prep (Enterprise) — Feature Lead</h4>
+                            <ul>
+                                <li>Auto-generates a 7-slide board deck and an Executive Brief from tabletop exercise results</li>
+                                <li>AI-powered Q&amp;A rehearsal ahead of the board meeting</li>
+                                <li>Turns training into boardroom-ready materials in minutes</li>
+                                <li>Tracks upcoming board meetings with a countdown and keeps past board decks on hand</li>
+                            </ul>
+                        </div>
+                        <div class="project-highlights">
+                            <h4>Incident Manager — Feature Lead</h4>
+                            <ul>
+                                <li>Real-time command center for live breach response</li>
+                                <li>Geographic map showing the status of every clinic location as healthy, incident in progress, or critical</li>
+                                <li>System status bar covering EHR, backup, email, patient portal, and firewall, alongside patient records at risk</li>
+                                <li>Timeline that logs every decision with the options considered, who decided, why, and the outcome</li>
+                                <li>Team tracker showing who is doing what, plus an evidence checklist</li>
+                                <li>Integrated chat and quick-action buttons for critical moves: notify the board, contact forensics, and draft a patient letter</li>
+                                <li>Full decision audit trail for compliance</li>
+                            </ul>
+                        </div>
+                        <div class="project-highlights">
+                            <h4>Accessibility &amp; Platform Experience</h4>
+                            <ul>
+                                <li>Accessibility Settings panel with light and dark themes, a dyslexia-friendly font option, high-contrast black/yellow mode, adjustable text size and spacing, and toggles to disable animations or hide images</li>
+                                <li>Navigation chatbot that takes users to the right page from a plain-language request, with microphone and audio controls</li>
+                                <li>Sign-in flow with authenticator-based <abbr title="two-factor authentication">2FA</abbr> and step-by-step identity verification progress</li>
+                                <li>Profile settings for photo, contact and clinic details, additional emails, and password</li>
+                            </ul>
+                        </div>
+                        <div class="project-highlights">
+                            <h4>Key Contributions</h4>
+                            <ul>
+                                <li>Designed login page and secure two-factor authentication (2FA) interface minimizing sign-in friction and cognitive load</li>
+                                <li>Conducted comprehensive accessibility audits for AA and AAA standards using automated tools and manual NVDA testing</li>
+                                <li>Developed automated accessibility testing suite using Pytest to validate WCAG 2.1 compliance</li>
+                                <li>Enhanced ARIA accessibility and built intuitive global navigation menus</li>
+                                <li>Integrated multi-language pack for assistive technology users</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span>Incident Response</span>
+                            <span>AI Simulations</span>
+                            <span>HIPAA Compliance</span>
+                            <span>WCAG 2.1</span>
+                            <span>ARIA</span>
+                            <span>Accessibility Testing</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Medishield Mobile App -->
+                <article class="project-card project-card-reverse" aria-labelledby="project-medishield-mobile">
+                    <div class="project-images">
+                        <div class="project-image-grid medishield-grid">
+                            <figure>
+                                <img src="images/medishield-mobile-today.png" alt="MediShield mobile Today screen with 2 critical items needing an owner before end of day, a Critical count of 2, a Controls passing rate of 87%, and a Needs an owner card for an unpatched remote access gateway at Northwind Clinics" loading="lazy">
+                                <figcaption>Today Triage</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-mobile-findings.png" alt="MediShield mobile Findings screen showing 6 findings, 4 open, and 1 critical, a search field, and filter chips, with finding cards for Unencrypted PHI in Transit (Critical, Pending Review) and Missing MFA for Admin Accounts (High, Approved) with HIPAA citations" loading="lazy">
+                                <figcaption>Findings</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-mobile-create.png" alt="MediShield mobile Create menu over the Findings screen with three options: New finding to log a security issue for review, New report to generate a client report, and New AI draft to write or paste AI content for review" loading="lazy">
+                                <figcaption>Quick Create</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/medishield-mobile-more.png" alt="MediShield mobile More screen with a profile card and menu items for Clients, Reports, Vendors and assets, Notifications, and a Feedback survey" loading="lazy">
+                                <figcaption>More &amp; Settings</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Freelance Consulting</span>
+                        <h3 id="project-medishield-mobile">Medishield Cybersecurity — Mobile App</h3>
+                        <p class="project-role">iOS Developer & Accessibility Engineer</p>
+                        <p class="project-description">
+                            Architected and built a secure, full-stack mobile application in Swift for iOS,
+                            providing corporate CISOs and clinical IT staff with mobile-first threat telemetry
+                            and incident routing. Integrated React and Docker with Supabase container stacks
+                            to establish an independent data pipeline for multi-role notification routing and
+                            lightweight numeric alert patterns.
+                        </p>
+                        <div class="project-highlights">
+                            <h4>Key Contributions</h4>
+                            <ul>
+                                <li>Built the full iOS application in Swift with a React/Docker backend and Supabase data pipeline for real-time multi-role incident notifications</li>
+                                <li>Achieved strict WCAG Level AAA compliance gates across the entire mobile interface</li>
+
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span>Swift / iOS</span>
+                            <span>React</span>
+                            <span>Docker</span>
+                            <span>Supabase</span>
+                            <span>WCAG AAA</span>
+                            <span>HIPAA</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: ReadEase -->
+                <article class="project-card project-card-reverse" aria-labelledby="project-readease">
+                    <div class="project-images">
+                        <div class="project-image-grid readease-grid">
+                            <figure class="featured-image">
+                                <img src="images/readease-login.png" alt="ReadEase login page with warm gradient design, email and password fields, and welcome back messaging for returning users" loading="lazy">
+                                <figcaption>Login Page</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/readease-signup.png" alt="ReadEase registration page with role selection, user details form, and school/teacher selection dropdowns" loading="lazy">
+                                <figcaption>Registration Flow</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/readease-alt.png" alt="ReadEase clean signup form with student role selection, name, email, password fields, and school selection" loading="lazy">
+                                <figcaption>Student Signup</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Capstone Project</span>
+                        <h3 id="project-readease">ReadEase (ThoughtsCost)</h3>
+                        <p class="project-role">Frontend Developer & UX Designer</p>
+                        <p class="project-description">
+                            Engineered accessible UI features for an educational platform supporting students
+                            with reading disabilities, including dyslexia and cognitive processing challenges.
+                            The platform includes real-time audio recording interfaces and progress indicators
+                            designed with WCAG 2.1 AAA compliance.
+                        </p>
+                        <div class="project-highlights">
+                            <h4>Key Contributions</h4>
+                            <ul>
+                                <li>Integrated WCAG 2.1 AAA standards into the frontend development lifecycle</li>
+                                <li>Designed state visualizations for recording workflows including time-elapsed banners and microphone status indicators</li>
+                                <li>Conducted rigorous manual accessibility testing focusing on keyboard navigation and visual affordances</li>
+                                <li>Optimized information architecture ensuring all interactive elements remain accessible via assistive technologies</li>
+                                <li>Reduced user anxiety through clear visual feedback and functional clarity</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span>WCAG 2.1 AAA</span>
+                            <span>Educational Tech</span>
+                            <span>Inclusive Design</span>
+                            <span>React</span>
+                            <span>Cognitive Accessibility</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- AI Projects Section -->
+                <div class="projects-secondary">
+                    <h3 class="secondary-heading">AI-Powered Accessibility Projects</h3>
+                    <div class="project-mini-grid">
+                        <article class="project-mini" aria-labelledby="project-alttext">
+                            <h4 id="project-alttext">AltText Jetson</h4>
+                            <p class="project-mini-subtitle">Real-Time AI Image Captioning</p>
+                            <p>
+                                AI-based accessibility tool on NVIDIA Jetson that generates real-time
+                                alt text descriptions from webcam input, enabling visually impaired users
+                                to access live image descriptions on affordable edge hardware.
+                            </p>
+                            <div class="project-mini-tags">
+                                <span>NVIDIA Jetson</span>
+                                <span>VILA-2.7B</span>
+                                <span>Assistive Tech</span>
+                            </div>
+                        </article>
+
+                        <article class="project-mini" aria-labelledby="project-equalplace">
+                            <h4 id="project-equalplace">EqualPlace</h4>
+                            <p class="project-mini-subtitle">Campus Accessibility Finder</p>
+                            <p>
+                                AI-powered Android app using Kotlin to help students and visitors
+                                locate and evaluate accessible venues on college campuses, promoting
+                                independent navigation for users with disabilities.
+                            </p>
+                            <figure class="project-mini-video">
+                                <video controls preload="metadata" poster="images/equalplace-video-poster.jpg" aria-label="EqualPlace demo video">
+                                    <source src="videos/equalplace-demo.mp4" type="video/mp4">
+                                    <track kind="captions" src="videos/equalplace-captions.vtt" srclang="en" label="English" default>
+                                    <p>
+                                        Your browser can't play this video.
+                                        <a href="videos/equalplace-demo.mp4">Download the EqualPlace demo video (MP4)</a>.
+                                    </p>
+                                </video>
+                                <figcaption>EqualPlace demo video (3 min 21 s)</figcaption>
+                            </figure>
+                            <details class="video-transcript">
+                                <summary>Read the EqualPlace video transcript</summary>
+                                <div class="video-transcript-body" tabindex="0" role="region" aria-label="EqualPlace video transcript">
+                                    <h5>Introduction</h5>
+                                    <p class="transcript-scene">[On screen: a photo of a student on campus looking confused while holding a note, then the EqualPlace logo, a wheelchair user in front of a building.]</p>
+                                    <p><strong>Narrator:</strong> Navigating a bustling college campus can be challenging enough, but finding accessible classrooms, event venues, or student services with reliable information—that can feel almost impossible. Introducing EqualPlace, the essential app for a more accessible college experience. Designed to empower students, faculty, and visitors, EqualPlace helps you find and navigate accessible facilities and events right on campus.</p>
+                                    <h5>Searching for a campus</h5>
+                                    <p class="transcript-scene">[On screen: the app's home screen with a search field, where the user types Seattle University over a photo of the campus, and a “Learn more about ratings” link.]</p>
+                                    <p><strong>Narrator:</strong> Our intuitive home screen makes finding specific campus venues simple. Just type in the name of the university you're interested in. For example, Seattle University, and EqualPlace will bring up all relevant accessible locations on that campus. You can also quickly learn how our unique rating system works right from the screen.</p>
+                                    <h5>The rating system</h5>
+                                    <p class="transcript-scene">[On screen: the Accessibility Rating System screen, which lists one to five stars with a description of each level.]</p>
+                                    <p><strong>Narrator:</strong> EqualPlace uses a comprehensive five-star rating system tailored to campus accessibility. Five stars indicates exceptional, highly detailed accessibility information for campus facilities, covering mobility, sensory, and cognitive needs, with proactive support from campus disability services. Four stars means comprehensive details on pathways, building access, and common accommodations like accessible restrooms and dedicated support contacts. Three stars provides a dedicated accessibility page with general features, but might be missing specifics for all sensory needs or specialized assistance. Two stars mentions a few general accessible features like ramps or elevators, but lacks specific details on a dedicated accessibility page. One star denotes basic university ADA compliance, with very few or no specific details about features. This system empowers students and staff to choose campus spaces that best meet their specific access requirements.</p>
+                                    <h5>Browsing venues</h5>
+                                    <p class="transcript-scene">[On screen: a list of Seattle University venues with their star ratings, including Lemieux Library and McGoldrick Learning Commons, the Connolly Center, the Student Center, Campion Hall, the Admissions Office, the Pigott Building and the University Services Building. The user opens Lemieux Library.]</p>
+                                    <p><strong>Narrator:</strong> After your search, EqualPlace provides a clear list of campus venues. Each listing instantly shows its accessibility rating, allowing you to quickly identify the most suitable options. Let's explore the Lemieux Library.</p>
+                                    <h5>Venue details</h5>
+                                    <p class="transcript-scene">[On screen: the Lemieux Library and McGoldrick Learning Commons profile, with the address 901 12th Ave, Seattle, WA 98122; accessibility details covering elevators, accessible restrooms, adjustable workstations, assistive technology, service animals and staff assistance; an email address, phone number and website; and a rating of four out of five stars.]</p>
+                                    <p><strong>Narrator:</strong> Here you would find a complete accessibility profile for the Lemieux Library. You see the exact email address and crucial details. Direct phone and email contacts are provided for specific accommodations. We also link the original website for the most up-to-date information, and also include the rating.</p>
+                                    <h5>Closing</h5>
+                                    <p class="transcript-scene">[On screen: the EqualPlace logo.]</p>
+                                    <p><strong>Narrator:</strong> EqualPlace is dedicated to fostering a truly inclusive campus environment. We believe that dedicated, transparent accessibility information is fundamental to make higher education accessible for everyone.</p>
+                                </div>
+                            </details>
+                            <div class="project-mini-tags">
+                                <span>Android</span>
+                                <span>Kotlin</span>
+                                <span>AI/ML</span>
+                            </div>
+                        </article>
+
+                        <article class="project-mini" aria-labelledby="project-visiaide">
+                            <h4 id="project-visiaide">VisiAide</h4>
+                            <p class="project-mini-subtitle">Photo Recognition for Accessibility</p>
+                            <p>
+                                Android app using GPT-4 for real-time image recognition, helping
+                                visually impaired users identify product details like expiration dates,
+                                ingredients, and allergens through a conversational interface.
+                            </p>
+                            <figure class="project-mini-video">
+                                <video controls preload="metadata" poster="images/visiaide-video-poster.jpg" aria-label="VisiAide demo video">
+                                    <source src="videos/visiaide-demo.mp4" type="video/mp4">
+                                    <track kind="captions" src="videos/visiaide-captions.vtt" srclang="en" label="English" default>
+                                    <p>
+                                        Your browser can't play this video.
+                                        <a href="videos/visiaide-demo.mp4">Download the VisiAide demo video (MP4)</a>.
+                                    </p>
+                                </video>
+                                <figcaption>VisiAide demo video (7 min 14 s)</figcaption>
+                            </figure>
+                            <details class="video-transcript">
+                                <summary>Read the VisiAide video transcript</summary>
+                                <div class="video-transcript-body" tabindex="0" role="region" aria-label="VisiAide video transcript">
+                                    <h5>Introduction</h5>
+                                    <p class="transcript-scene">[On screen: the VisiAide logo.]</p>
+                                    <p><strong>Narrator:</strong> But what if there was technology that could bridge that gap? I wanted to share an AI-powered vision-based recognition app that I prototyped, called VisiAide, designed to empower individuals with visual disabilities. This app helps people with visual impairments to take a picture of an object, ask questions about it by speaking, and then get an audio response to their questions. Let's walk through three scenarios next.</p>
+                                    <h5>Scenario 1: Shopping for jeans</h5>
+                                    <p class="transcript-scene">[On screen: a Macy's storefront, then a screen recording of the app. The app has two buttons, Camera and Speak. The user photographs the leather label on a pair of Levi's jeans and asks a question by voice.]</p>
+                                    <p><strong>Narrator:</strong> A person with a visual impairment walks into a Macy's store, browsing for a new pair of jeans. Though they can locate the jeans section, without the ability to easily see labels or tags, it's often challenging to find the right style, size, or color. To solve this problem, they simply take a picture of the label at the back of the jeans and then ask the question, “Tell me more about these jeans.” The app describes the product via audio and also tells them the waist and inseam length. Whether they ask about the fabric, care instructions, or available colors, VisiAide delivers the answers, making the shopping experience seamless and empowering for the user. The app features two main buttons: Camera and Speak. The Camera button opens the camera, allowing the user to take a photo of the item they are viewing. The Speak button enables the user to ask a question about the image. Both the photo and the question are then sent to OpenAI, which processes the input and returns a response to the user.</p>
+                                    <p><strong>User:</strong> Tell me more information about these jeans.</p>
+                                    <p><strong>VisiAide:</strong> Thinking about your question. The jeans you're looking at are Levi Strauss &amp; Co. 505 style jeans. Here are some details about them. 1. Model: the 505 is a classic fit with a straight leg, known for its versatility and comfort. 2. Size: the tag indicates a waist size of 32 inches (W32) and an inseam length of 30 inches (L30). 3. History: the 505 jeans were first introduced in the 1960s and have since become a staple in denim fashion. They were created to provide an alternative to the 501 model, offering a more relaxed fit. 4. Material: typically made from cotton denim, the 505 jeans are known for their durability and comfort, often including a small percentage of elastane for added stretch. 5. Design features: they generally feature a zip fly, five-pocket styling, and the iconic leather patch on the back. Overall, the 505 model is celebrated for its classic American style and adaptability for various occasions.</p>
+                                    <h5>Scenario 2: Checking a grocery item for allergens</h5>
+                                    <p class="transcript-scene">[On screen: a supermarket aisle, then a screen recording of the user photographing the back of a brownie brittle package and asking two questions by voice.]</p>
+                                    <p><strong>Narrator:</strong> A person with a visual impairment is shopping at a grocery store and picks up a pack of brownie brittle. They want to know two key details: the expiry date, and whether it contains peanuts, since they have a peanut allergy. Using VisiAide, they take a picture of the package and ask, “What is the expiration date?” to hear the expiry date of the product. Once they hear this information, they also ask, “Does this item contain peanuts?” They get the response indicating that the product was made in a factory that processes peanuts. This quick, accessible interaction empowers them to shop groceries confidently and independently, with vital information at their fingertips, making allergy management and food safety much simpler.</p>
+                                    <p><strong>User:</strong> Does this item contain peanuts?</p>
+                                    <p><strong>VisiAide:</strong> Thinking about your question. Yes, the label indicates that the product is manufactured on the same equipment that processes peanuts, so it may contain traces of peanuts. It's essential to check this if you have a peanut allergy.</p>
+                                    <p><strong>User:</strong> What is the expiration date for this item?</p>
+                                    <p><strong>VisiAide:</strong> Thinking about your question. The expiration date for the item is April 30, 2025.</p>
+                                    <h5>Scenario 3: Reading a supplement label</h5>
+                                    <p class="transcript-scene">[On screen: a screen recording of the user photographing the Supplement Facts label on a supplement bottle and asking a question by voice.]</p>
+                                    <p><strong>User:</strong> How many omega-3 fatty acids are in this item?</p>
+                                    <p><strong>VisiAide:</strong> Thinking about your question. The item contains a total of 230 milligrams of omega-3 fatty acids per serving, which includes EPA and DHA. Specifically, it lists: total omega-3 fatty acids, 230 milligrams; EPA (eicosapentaenoic acid), 140 milligrams; DHA (docosahexaenoic acid), 670 milligrams. Make sure to check if there's any specific serving size or dosage mentioned on the label for accuracy.</p>
+                                    <h5>Conclusion</h5>
+                                    <p class="transcript-scene">[On screen: an OpenAI GPT-4 graphic.]</p>
+                                    <p><strong>Narrator:</strong> In conclusion, AI-based tools provide a wonderful opportunity to help individuals with visual disabilities. VisiAide is a prototype that uses the OpenAI GPT-4 model for advanced image recognition, along with Android speech libraries, to demonstrate some of the benefits to individuals with visual disabilities. With its ability to interpret images and respond to user queries in a natural, conversational manner, VisiAide not only enhances, say, the shopping experience, but also fosters a sense of autonomy and security for those navigating the challenges of visual impairment.</p>
+                                </div>
+                            </details>
+                            <div class="project-mini-tags">
+                                <span>GPT-4</span>
+                                <span>Computer Vision</span>
+                                <span>Kotlin</span>
+                            </div>
+                        </article>
+
+                        <article class="project-mini" aria-labelledby="project-vocaltext">
+                            <h4 id="project-vocaltext">VocalText</h4>
+                            <p class="project-mini-subtitle">Audio Summarization Tool</p>
+                            <p>
+                                GPT-4 powered app that generates audio summaries of web content,
+                                improving accessibility and reducing screen reader dependence for
+                                visually impaired users.
+                            </p>
+                            <div class="project-mini-tags">
+                                <span>GPT-4</span>
+                                <span>Audio</span>
+                                <span>Web Accessibility</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section" aria-labelledby="experience-heading">
+            <div class="container">
+                <h2 id="experience-heading">Experience</h2>
+                <div class="timeline">
+                    <article class="timeline-item" aria-labelledby="exp-medishield">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">November 2025 – Present</span>
+                            <h3 id="exp-medishield">Freelance Accessibility Consultant</h3>
+                            <p class="timeline-company">Medishield Cybersecurity · Seattle, WA</p>
+                            <p>
+                                Leading accessibility initiatives for a healthcare cybersecurity platform,
+                                including UX design, automated testing implementation, and WCAG compliance audits.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item" aria-labelledby="exp-thoughtscost">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">September 2025 – Present</span>
+                            <h3 id="exp-thoughtscost">Frontend Developer – Capstone Project</h3>
+                            <p class="timeline-company">ThoughtsCost · Seattle, WA</p>
+                            <p>
+                                Engineering accessible UI features for an educational platform supporting
+                                students with reading disabilities, ensuring WCAG 2.1 AAA compliance.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item" aria-labelledby="exp-bocoup">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">June 2025 – July 2025</span>
+                            <h3 id="exp-bocoup">Software Engineering Intern</h3>
+                            <p class="timeline-company">Bocoup (with AAPD) · Boston, MA</p>
+                            <p>
+                                Designed information architecture for the ARIA-AT platform and developed
+                                accessible frontend features, optimizing screen reader UX and integrating
+                                automated accessibility testing into <abbr title="continuous integration and continuous delivery">CI/CD</abbr> pipelines.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item" aria-labelledby="exp-afb">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">June 2024 – August 2024</span>
+                            <h3 id="exp-afb">Digital Accessibility Intern</h3>
+                            <p class="timeline-company">American Foundation for the Blind · Arlington, VA</p>
+                            <p>
+                                Conducted accessibility evaluations using assistive technologies,
+                                applied inclusive design principles, and provided recommendations
+                                for interface improvements based on screen reader testing.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading">Let's Connect</h2>
+                <p class="contact-intro">
+                    I'm currently seeking UX Design opportunities where I can apply my expertise
+                    in accessibility and inclusive design. Let's discuss how I can contribute to your team.
+                </p>
+                <div class="contact-methods">
+                    <a href="mailto:rohitsen@outlook.com" class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                            </svg>
+                        </span>
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">rohitsen@outlook.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/rohit-sen-b6a02925a/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect width="4" height="12" x="2" y="9"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </span>
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">Connect with me <span class="visually-hidden">(opens in a new tab)</span></span>
+                    </a>
+                    <a href="tel:425-444-1786" class="contact-card">
+                        <span class="contact-icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </span>
+                        <span class="contact-label">Phone</span>
+                        <span class="contact-value">425-444-1786</span>
+                    </a>
+                </div>
+                <div class="resume-download">
+                    <a href="files/RohitSen_ResumeOctober2026.pdf" class="btn btn-primary" download>
+                        Download Resume (PDF)
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <nav class="footer-nav" aria-label="Site map">
+                <ul class="footer-nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <p>&copy; 2026 Rohit Sen. Designed with accessibility in mind.</p>
+            <p class="footer-note">
+                This portfolio is WCAG 2.1 AAA compliant.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close image preview">&times;</button>
+        <figure class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <figcaption id="lightbox-caption" aria-live="polite"></figcaption>
+        </figure>
+        <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Glossary of terms used across the portfolio, by Rohit Sen.">
+  <title>Glossary | Rohit Sen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+  <script src="lightbox.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="index.html"><span class="mark" aria-hidden="true">RS</span>Rohit Sen</a>
+      <ul class="pill-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="glossary.html" aria-current="page">Glossary</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="wrap crumbs">
+      <nav aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Glossary</span></li></ol></nav>
+    </div>
+
+    <section class="page-intro" aria-labelledby="page-heading">
+      <div class="wrap">
+        <h1 id="page-heading">Glossary</h1>
+        <p class="lead"><abbr title="user experience">UX</abbr> and accessibility terms used across the projects and experience pages.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="glossary-heading">
+      <div class="wrap">
+        <h2 id="glossary-heading" class="visually-hidden">Terms</h2>
+        <dl class="glossary">
+          <dt>AA and AAA</dt><dd>Conformance levels in WCAG. AA is the standard level. AAA is the strictest, with more requirements such as higher text contrast.</dd>
+          <dt>AAPD</dt><dd>American Association of People with Disabilities, a nonprofit that advocates for disability rights.</dd>
+          <dt>Alt text</dt><dd>A short written description of an image, read aloud by screen readers.</dd>
+          <dt>ARIA</dt><dd>Accessible Rich Internet Applications. Extra labels in web code that tell screen readers what a control is and what it does.</dd>
+          <dt>CI/CD</dt><dd>Continuous integration and continuous delivery. Automated steps that test and release software each time it changes.</dd>
+          <dt>CISO</dt><dd>Chief information security officer, the executive responsible for an organization's cybersecurity.</dd>
+          <dt>EHR</dt><dd>Electronic health record, the digital system clinics use to store patient information.</dd>
+          <dt>HIPAA</dt><dd>Health Insurance Portability and Accountability Act, a United States law that protects patient health information.</dd>
+          <dt>NVDA</dt><dd>NonVisual Desktop Access, a free screen reader for Windows.</dd>
+          <dt>PHI</dt><dd>Protected health information: any health data that can identify a patient.</dd>
+          <dt>Screen reader</dt><dd>Software that reads on-screen content aloud or in Braille for people who are blind or have low vision. Examples include NVDA, VoiceOver, and TalkBack.</dd>
+          <dt>Tabletop exercise</dt><dd>A practice drill where a team talks through an emergency scenario without touching real systems.</dd>
+          <dt>Telemetry</dt><dd>Automatic data about how a system is behaving, such as security events.</dd>
+          <dt>Two-factor authentication (2FA)</dt><dd>Signing in with a password plus a second proof, such as a code from an app.</dd>
+          <dt>UX</dt><dd>User experience: how a product works and feels for the people using it.</dd>
+          <dt>WCAG</dt><dd>Web Content Accessibility Guidelines, the international standard for making digital content accessible. Versions 2.1 and 2.2 are current.</dd>
+        </dl>
+      </div>
+    </section>
+    </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="settings">
+        <div class="settings-group" role="group" aria-labelledby="theme-label">
+          <p class="settings-label" id="theme-label">Color theme</p>
+          <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+          <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          <button type="button" data-set-theme="contrast" aria-pressed="false">High contrast</button>
+        </div>
+        <div class="settings-group" role="group" aria-labelledby="text-label">
+          <p class="settings-label" id="text-label">Text size</p>
+          <button type="button" data-set-text="standard" aria-pressed="true">Standard</button>
+          <button type="button" data-set-text="large" aria-pressed="false">Large</button>
+        </div>
+      </div>
+      <nav aria-label="Site map">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="glossary.html" aria-current="page">Glossary</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Rohit Sen. Built toward <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.2 AAA. Conformance is under review until audited.</p>
+    </div>
+  </footer>
+</body>
+</html>

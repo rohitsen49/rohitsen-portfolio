@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case study: ReadEase, an educational app for students with reading disabilities, by Rohit Sen.">
+  <title>ReadEase case study | Rohit Sen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+  <script src="lightbox.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="index.html"><span class="mark" aria-hidden="true">RS</span>Rohit Sen</a>
+      <ul class="pill-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="wrap crumbs">
+      <nav aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><span aria-current="page">ReadEase</span></li></ol></nav>
+    </div>
+
+    <section class="page-intro" aria-labelledby="page-heading">
+      <div class="wrap">
+        <p class="eyebrow">Capstone project</p>
+        <h1 id="page-heading">ReadEase</h1>
+        <p class="lead muted">Frontend developer and <abbr title="user experience">UX</abbr> designer</p>
+        <p class="lead">ReadEase is an educational platform for students with reading disabilities, including dyslexia and cognitive processing challenges.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="problem-heading">
+      <div class="wrap bento">
+        <div class="card s6">
+          <h2 id="problem-heading">The problem</h2>
+          <p>Students with dyslexia and related cognitive processing challenges often struggle with reading tools that were not designed for them. Their progress is hard to measure, and the feedback they get can feel discouraging. Teachers also need a practical way to check in on each student's reading and set work that fits their level.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <div class="wrap">
+        <h2 id="features-heading" class="section-title">How it helps</h2>
+        <div class="bento">
+          <article class="card s6" aria-labelledby="f-audio">
+            <h3 id="f-audio">Reading audio tracker</h3>
+            <p>Helps students measure their own fluency while reading, using real-time audio recording with time-elapsed banners and microphone status indicators.</p>
+          </article>
+          <article class="card s6" aria-labelledby="f-assistant">
+            <h3 id="f-assistant">Interactive assistant</h3>
+            <p>Helps students and teachers learn the features of the application through guided, interactive help.</p>
+          </article>
+          <article class="card s6" aria-labelledby="f-assessments">
+            <h3 id="f-assessments">Tailored assessments</h3>
+            <p>Gives teachers the ability to create assessments that can be tailored to specific students.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="a11y-heading">
+      <div class="wrap bento">
+        <div class="card s6">
+          <h2 id="a11y-heading">Accessibility approach</h2>
+          <ul class="list">
+            <li>Integrated <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.1 AAA standards into the frontend development lifecycle</li>
+            <li>Designed state visualizations for recording workflows, including time-elapsed banners and microphone status indicators</li>
+            <li>Tested by hand with a focus on keyboard navigation and visual affordances</li>
+            <li>Organized the information architecture so every interactive element works with assistive technologies</li>
+            <li>Reduced user anxiety through clear visual feedback</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="screens-heading">
+      <div class="wrap">
+        <h2 id="screens-heading">Screens</h2>
+        <p class="muted section-title">Each screenshot has a full text description for screen reader users.</p>
+        <div class="shots">
+          <figure><img src="images/readease-login.png" alt="ReadEase login page with warm gradient design, email and password fields, and welcome back messaging for returning users" loading="lazy"><figcaption>Login page</figcaption></figure>
+          <figure><img src="images/readease-signup.png" alt="ReadEase registration page with role selection, user details form, and school/teacher selection dropdowns" loading="lazy"><figcaption>Registration flow</figcaption></figure>
+          <figure><img src="images/readease-alt.png" alt="ReadEase clean signup form with student role selection, name, email, password fields, and school selection" loading="lazy"><figcaption>Student signup</figcaption></figure>
+        </div>
+        <h3 class="older-heading">Home page and dashboards</h3>
+        <div class="shots">
+          <figure><img src="images/readease-homepage.png" alt="ReadEase home page with the headline Unlock the joy of reading, one chapter at a time, a short description, Login and Join now buttons, stats for grades 3 to 8, live educator progress data and an AI Q and A helper, and three cards describing Vision, Mission, and Goals" loading="lazy"><figcaption>Home page</figcaption></figure>
+          <figure><img src="images/readease-studentpage.png" alt="ReadEase student dashboard welcoming student1, with a Goals panel that has status, type, and sort filters and a table of goals such as Record yourself reading and Read for 30 minutes, each with a date and progress" loading="lazy"><figcaption>Student dashboard</figcaption></figure>
+          <figure><img src="images/readease-teacherpage.png" alt="ReadEase teacher dashboard welcoming teacher1, with three panels: Students with a list of student accounts and View progress links, Books with a search field and a list of titles, and Assessments with a search field and a list of assessments, each with an Open link" loading="lazy"><figcaption>Teacher dashboard</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="more-heading">
+      <div class="wrap">
+        <div class="card cta">
+          <div>
+            <h2 id="more-heading">More projects</h2>
+            <p>See the other projects, including MediShield Cybersecurity and the AI-powered accessibility prototypes.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-ghost" href="projects.html">Back to all projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="settings">
+        <div class="settings-group" role="group" aria-labelledby="theme-label">
+          <p class="settings-label" id="theme-label">Color theme</p>
+          <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+          <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          <button type="button" data-set-theme="contrast" aria-pressed="false">High contrast</button>
+        </div>
+        <div class="settings-group" role="group" aria-labelledby="text-label">
+          <p class="settings-label" id="text-label">Text size</p>
+          <button type="button" data-set-text="standard" aria-pressed="true">Standard</button>
+          <button type="button" data-set-text="large" aria-pressed="false">Large</button>
+        </div>
+      </div>
+      <nav aria-label="Site map">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Rohit Sen. Built toward <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.2 AAA. Conformance is under review until audited.</p>
+    </div>
+  </footer>
+</body>
+</html>

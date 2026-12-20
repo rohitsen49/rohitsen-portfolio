@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case study: enterprise incident-readiness features, UX design and accessibility work for MediShield Cybersecurity, by Rohit Sen.">
+  <title>MediShield Cybersecurity case study | Rohit Sen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+  <script src="lightbox.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="index.html"><span class="mark" aria-hidden="true">RS</span>Rohit Sen</a>
+      <ul class="pill-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="wrap crumbs">
+      <nav aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><span aria-current="page">MediShield Cybersecurity</span></li></ol></nav>
+    </div>
+
+    <section class="page-intro" aria-labelledby="page-heading">
+      <div class="wrap">
+        <p class="eyebrow">Freelance iOS engineer, accessibility engineer and frontend engineer · 2025 to present</p>
+        <h1 id="page-heading">MediShield Cybersecurity</h1>
+        <p class="lead muted">Enterprise feature lead, <abbr title="user experience">UX</abbr> design and accessibility</p>
+        <p class="lead">MediShield helps healthcare clinics prepare for and respond to security incidents. I led the enterprise incident-readiness features and the accessibility work behind the redesigned interface.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="plain-heading">
+      <div class="wrap">
+        <div class="card">
+          <h2 id="plain-heading" class="eyebrow">In plain language</h2>
+          <p class="plain">Hospitals and clinics can be attacked by hackers who lock their computers and steal patient records. MediShield gives clinic staff a way to practice that situation, and a tool to manage the real thing if it happens. I designed the screens for both, and made sure people who use screen readers or only a keyboard can complete every step.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="problem-heading">
+      <div class="wrap bento">
+        <div class="card s6">
+          <h2 id="problem-heading">The problem</h2>
+          <p>Clinic teams rarely practice a breach until one is happening. When it does, decisions about systems, patients, and the board have to be made under pressure, and the record of those decisions matters to regulators.</p>
+        </div>
+        <div class="card s6">
+          <h2>My role</h2>
+          <p>I led three enterprise features that take a clinic team from rehearsing a breach, to briefing the board on the results, to running a live response. I also did the <abbr title="user experience">UX</abbr> design and accessibility work behind the redesigned interface.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <div class="wrap">
+        <h2 id="features-heading" class="section-title">What I built</h2>
+        <div class="bento">
+          <article class="card s6" aria-labelledby="f-tabletop">
+            <h3 id="f-tabletop">Tabletop exercises</h3>
+            <p class="muted">Role-play incident-response drills. Each exercise uses a scenario, and every role in it is assigned to a team member.</p>
+            <p>An AI "Incident Manager" plays the lead, narrates the timeline, and responds to what participants say in the session chat. Each session ends with a debrief. You can also write your own scenarios with 2 to 8 roles.</p>
+          </article>
+          <article class="card s6" aria-labelledby="f-board">
+            <h3 id="f-board">Board meeting prep</h3>
+            <p class="muted">Turns a completed tabletop exercise into board materials.</p>
+            <p>Pick a finished exercise and generate either a board deck or an executive brief from its results.</p>
+          </article>
+          <article class="card s6" aria-labelledby="f-calendar">
+            <h3 id="f-calendar">Board calendar</h3>
+            <p class="muted">Board meetings you add manually, with reminders for upcoming meetings and key dates.</p>
+            <p>Each meeting has a title, date, time, and platform (a video or chat service), with a join link or server address. The app checks that the link matches the platform's domain. Meetings can be exported to the common calendar apps.</p>
+          </article>
+          <article class="card s6" aria-labelledby="f-incident">
+            <h3 id="f-incident">Incident manager</h3>
+            <p class="muted">A demo view, not a live tool.</p>
+            <p>It shows a red alert bar, system status, an event timeline, team and evidence tracking, and a chat footer. All data is simulated for a fictional ransomware incident. The action buttons only show messages and send nothing. The page also states that the service handles remote incidents only, not on-site matters.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="screens-heading">
+      <div class="wrap">
+        <h2 id="screens-heading">Screens</h2>
+        <p class="muted section-title">Each screenshot has a full text description for screen reader users.</p>
+        <div class="shots">
+          <figure><img src="images/medishield-dashboard.png" alt="MediShield dashboard welcoming the analyst with summary cards for 3 active clients, 6 active engagements, 23 open findings, and 0 pending approvals, a Recent Findings table with client, risk, and status columns, an AI Monitoring panel with top alerts and Review the draft and Start a tabletop buttons, and an Open Findings by Risk Level chart" loading="lazy"><figcaption>Dashboard</figcaption></figure>
+          <figure><img src="images/medishield-incident-command.png" alt="MediShield Incident Manager command center showing a remote incident support notice, an active critical ransomware incident on the EHR and backup servers with an End Incident button, a system status bar with EHR, Backup, Email, Patient Portal, and Firewall systems and 1,200 patient records at risk with 2 of 5 systems down, an incident timeline with the options considered, who decided, why, and the outcome, and a team response tracker listing each responder's role and status" loading="lazy"><figcaption>Incident manager: command center</figcaption></figure>
+          <figure><img src="images/medishield-incident-chat.png" alt="MediShield Incident Manager lower section showing an evidence checklist with logs captured, backup isolated, forensics engaged, and systems hardened, followed by the incident chat where team members post updates on isolating the EHR server, the affected backup, and starting breach assessment, and action buttons to notify the board, contact forensics, draft a letter, and call insurance" loading="lazy"><figcaption>Incident manager: response chat</figcaption></figure>
+          <figure><img src="images/medishield-board-overview.png" alt="MediShield Board Meeting Prep page with a boardroom scene, stats for 12 total exercises generated, 20 minute average prep time, and 8 decks used this quarter, a Ransomware on the EHR exercise with Board Deck, Executive Brief, and Board Q&amp;A buttons, and a list of past board decks" loading="lazy"><figcaption>Board meeting prep</figcaption></figure>
+          <figure><img src="images/medishield-board-calendar.png" alt="MediShield Board Calendar for November 2026 with a month view, a selected day, and a list of upcoming board meetings, task due dates, and an Add Meeting button" loading="lazy"><figcaption>Board calendar</figcaption></figure>
+          <figure><img src="images/medishield-tabletop-overview.png" alt="MediShield Tabletop Exercises page with sidebar navigation, a simulated clinic waiting room scene, an In Progress Ransomware on the EHR session, and an Add Custom Exercise button" loading="lazy"><figcaption>Tabletop exercises: overview</figcaption></figure>
+          <figure><img src="images/medishield-tabletop-library.png" alt="MediShield Tabletop Exercises scenario library with a Ransomware on the EHR card rated Intermediate at about 60 minutes with 5 roles, a Run This Exercise button, and a Past Exercises list showing the completed Ransomware on the EHR session" loading="lazy"><figcaption>Tabletop exercises: scenario library</figcaption></figure>
+        </div>
+        <h3 class="older-heading">Sign-in and verification</h3>
+        <div class="shots">
+          <figure><img src="images/medishield-signin.png" alt="MediShield Welcome back sign-in page with an authorized personnel notice, email address and password fields, a Forgot password link, and a Sign in securely button" loading="lazy"><figcaption>Sign-in</figcaption></figure>
+          <figure><img src="images/medishield-verify-identity.png" alt="MediShield Verify your identity page asking for the six-digit code from the authenticator app, with a code entry field, a Verify and Continue button, and a Sign out link" loading="lazy"><figcaption>Two-factor verification</figcaption></figure>
+        </div>
+        <h3 class="older-heading">Earlier version: sign-in and verification</h3>
+        <div class="shots shots-4">
+          <figure><img src="images/medishield-older/earlier-2fa.png" alt="Earlier MediShield two-factor step titled One more step to keep PHI safe, with a verification code entry panel" loading="lazy"><figcaption>Earlier two-factor step</figcaption></figure>
+          <figure><img src="images/medishield-older/earlier-login.png" alt="Earlier MediShield sign-in page titled Protecting patient data, one login at a time, with email and password fields and a sign-in button" loading="lazy"><figcaption>Earlier sign-in</figcaption></figure>
+          <figure><img src="images/medishield-older/earlier-session.png" alt="Earlier MediShield Securing your session loading screen with a progress bar" loading="lazy"><figcaption>Earlier session check</figcaption></figure>
+          <figure><img src="images/medishield-older/earlier-verify.png" alt="Earlier MediShield Verifying your credentials loading screen with a progress bar" loading="lazy"><figcaption>Earlier credential check</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="a11y-heading">
+      <div class="wrap bento">
+        <div class="card s6">
+          <h2 id="a11y-heading">Accessibility approach</h2>
+          <ul class="list">
+            <li>Designed the login page and secure two-factor authentication (<abbr title="two-factor authentication">2FA</abbr>) interface to minimize sign-in friction and cognitive load</li>
+            <li>Audited against AA and AAA standards using automated tools and manual <abbr title="NonVisual Desktop Access, a free screen reader for Windows">NVDA</abbr> testing</li>
+            <li>Developed an automated accessibility testing suite in Pytest to validate <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.1 compliance</li>
+            <li>Improved <abbr title="Accessible Rich Internet Applications">ARIA</abbr> support and built global navigation menus that are easy to use</li>
+            <li>Integrated a multi-language pack for assistive technology users</li>
+          </ul>
+        </div>
+        <div class="card s6">
+          <h2>Platform experience</h2>
+          <ul class="list">
+            <li>Accessibility Settings panel with light and dark themes, a dyslexia-friendly font option, high-contrast black and yellow mode, adjustable text size and spacing, and toggles to turn off animations or hide images</li>
+            <li>Navigation chatbot that takes users to the right page from a plain-language request, with microphone and audio controls</li>
+            <li>Sign-in flow with authenticator-based <abbr title="two-factor authentication">2FA</abbr> and step-by-step identity verification progress</li>
+            <li>Profile settings for photo, contact and clinic details, additional emails, and password</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="mobile-heading">
+      <div class="wrap">
+        <div class="card cta">
+          <div>
+            <h2 id="mobile-heading">Related: the mobile app</h2>
+            <p>I also built the MediShield iOS app in Swift, to <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> Level AAA compliance gates across the entire interface.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="medishield-mobile.html">Read about the mobile app</a>
+            <a class="btn btn-ghost" href="projects.html">Back to all projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="settings">
+        <div class="settings-group" role="group" aria-labelledby="theme-label">
+          <p class="settings-label" id="theme-label">Color theme</p>
+          <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+          <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          <button type="button" data-set-theme="contrast" aria-pressed="false">High contrast</button>
+        </div>
+        <div class="settings-group" role="group" aria-labelledby="text-label">
+          <p class="settings-label" id="text-label">Text size</p>
+          <button type="button" data-set-text="standard" aria-pressed="true">Standard</button>
+          <button type="button" data-set-text="large" aria-pressed="false">Large</button>
+        </div>
+      </div>
+      <nav aria-label="Site map">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="glossary.html">Glossary</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Rohit Sen. Built toward <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.2 AAA. Conformance is under review until audited.</p>
+    </div>
+  </footer>
+</body>
+</html>

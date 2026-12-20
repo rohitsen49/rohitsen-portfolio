@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UX design and accessibility projects by Rohit Sen, including MediShield Cybersecurity, ReadEase, and AI-powered accessibility prototypes.">
+  <title>Projects | Rohit Sen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+  <script src="lightbox.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="index.html"><span class="mark" aria-hidden="true">RS</span>Rohit Sen</a>
+      <ul class="pill-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div class="wrap crumbs">
+      <nav aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Projects</span></li></ol></nav>
+    </div>
+
+    <section class="page-intro" aria-labelledby="page-heading">
+      <div class="wrap">
+        <h1 id="page-heading">Projects</h1>
+        <p class="lead"><abbr title="user experience">UX</abbr> design and accessibility work. Each project covers the problem, my role, and what I built. Videos include captions and full transcripts. Unfamiliar terms are explained in the <a href="glossary.html">glossary</a>.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="major-heading">
+      <div class="wrap">
+        <h2 id="major-heading" class="section-title">Major projects</h2>
+        <div class="bento">
+
+          <article class="card s6" aria-labelledby="project-medishield">
+            <div>
+              <h3 id="project-medishield">MediShield Cybersecurity</h3>
+              <p class="card-wide">Clinic teams rarely practice a breach until one is happening. When it does, decisions about systems, patients, and the board have to be made under pressure, and the record of those decisions matters to regulators.</p>
+              <div class="split">
+                <div>
+                  <h4>Key features</h4>
+                  <ul class="list">
+                    <li><strong>Tabletop exercises:</strong> role-play breach drills, with an AI "Incident Manager" that plays the lead</li>
+                    <li><strong>Board meeting prep:</strong> turns a completed drill into a board deck or an executive brief</li>
+                    <li><strong>Board calendar:</strong> board meetings, reminders, and export to common calendar apps</li>
+                    <li><strong>Incident manager (demo):</strong> a simulated command center for a fictional ransomware incident</li>
+                  </ul>
+                  <p><a href="medishield.html">Read the full MediShield case study</a></p>
+                </div>
+                <figure>
+                  <img src="images/medishield-dashboard.png" alt="MediShield dashboard welcoming the analyst with summary cards for 3 active clients, 6 active engagements, 23 open findings, and 0 pending approvals, a Recent Findings table with client, risk, and status columns, an AI Monitoring panel with top alerts and Review the draft and Start a tabletop buttons, and an Open Findings by Risk Level chart" loading="lazy">
+                  <figcaption>MediShield dashboard</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <article class="card s6" aria-labelledby="project-medishield-mobile">
+            <div>
+              <h3 id="project-medishield-mobile">MediShield Mobile App</h3>
+              <p class="card-wide">Security leaders and clinical IT staff need to see threats and act on them quickly, even away from their desks. Alerts have to reach the right person, and the app has to be usable by everyone, including people who rely on assistive technology.</p>
+              <div class="split">
+                <div>
+                  <h4>Key features</h4>
+                  <ul class="list">
+                    <li><strong>Today triage:</strong> critical items that need an owner before the end of the day</li>
+                    <li><strong>Findings:</strong> severity, status, and HIPAA citations, with search and filters</li>
+                    <li><strong>Alerts and quick create:</strong> real-time notifications for each role, and a fast way to log findings or generate reports</li>
+                  </ul>
+                  <p><a href="medishield-mobile.html">Read the full MediShield Mobile App project page</a></p>
+                </div>
+                <figure class="shot-portrait">
+                  <img src="images/medishield-mobile-today.png" alt="MediShield mobile Today screen with 2 critical items needing an owner before end of day, a Critical count of 2, a Controls passing rate of 87%, and a Needs an owner card for an unpatched remote access gateway at Harbor Point Clinics" loading="lazy">
+                  <figcaption>MediShield mobile Today screen</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <article class="card s6" aria-labelledby="project-readease">
+            <div>
+              <h3 id="project-readease">ReadEase</h3>
+              <p class="card-wide">ReadEase is an educational application that helps students with reading disabilities, including dyslexia and cognitive processing challenges. Many students in this group struggle with reading tools that were not built for them, and their progress is hard to see. ReadEase gives them clear feedback on their reading and gives teachers a practical way to support each student.</p>
+              <div class="split">
+                <div>
+                  <h4>Key features</h4>
+                  <ul class="list">
+                    <li><strong>Reading audio tracker:</strong> helps students measure their own fluency while reading</li>
+                    <li><strong>Interactive assistant:</strong> helps students and teachers learn the features of the application</li>
+                    <li><strong>Tailored assessments:</strong> lets teachers create assessments tailored to specific students</li>
+                  </ul>
+                  <p><a href="readease.html">Read the full ReadEase project page</a></p>
+                </div>
+                <figure>
+                  <img src="images/readease-homepage.png" alt="ReadEase home page with the headline Unlock the joy of reading, one chapter at a time, a short description, Login and Join now buttons, stats for grades 3 to 8, live educator progress data and an AI Q and A helper, and three cards describing Vision, Mission, and Goals" loading="lazy">
+                  <figcaption>ReadEase home page</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="prototypes" aria-labelledby="prototypes-heading">
+      <div class="wrap">
+        <h2 id="prototypes-heading">Projects</h2>
+        <p class="muted section-title">Working prototypes that use computer vision and language models to make everyday information easier to reach. Each has been presented at a conference.</p>
+        <div class="bento">
+          <article class="card s6" aria-labelledby="project-vocaltext">
+            <div>
+              <h3 id="project-vocaltext">VocalText</h3>
+              <p class="card-wide">Blind and low-vision users spend a lot of time getting through web pages with a screen reader. VocalText gives them a short audio summary, so they can decide what to read in full.</p>
+              <div class="split">
+                <div>
+                  <h4>Key features</h4>
+                  <ul class="list">
+                    <li><strong>Summaries of your choice:</strong> about 100, 200, or 300 words</li>
+                    <li><strong>Read aloud, your way:</strong> start automatically, with pause and speed controls</li>
+                    <li><strong>Settings for comfort:</strong> voice, text size, and high-contrast colors</li>
+                  </ul>
+                  <p><a href="vocaltext.html">Read the full VocalText project page</a></p>
+                </div>
+                <figure class="shot-portrait">
+                  <img src="images/VocalTextMainMenuMobile.png" alt="VocalText phone screen showing a Wikipedia article about the tomatillo in a browser, with the page address bar and the VocalText B and S buttons at the top" loading="lazy">
+                  <figcaption>VocalText on a phone</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+          <article class="card s6" aria-labelledby="project-equalplace">
+            <div>
+              <h3 id="project-equalplace">EqualPlace</h3>
+              <p class="card-wide">Students and visitors with disabilities struggle to find reliable accessibility information about event venues and campus buildings. Without it, it is hard to plan a visit with confidence.</p>
+              <div class="split">
+                <div>
+                  <h4>Key features</h4>
+                  <ul class="list">
+                    <li><strong>Search by city:</strong> type a city or area to see its venues. Filter by minimum rating, by whether a contact is listed, or by features such as a step-free entrance, a hearing loop, or ASL interpreters</li>
+                    <li><strong>Star ratings for accessibility:</strong> each venue gets 1 to 5 stars showing how accessible it is, from 1 star for a basic ADA compliance statement to 5 stars for exceptional detail</li>
+                    <li><strong>Venue profiles:</strong> accessibility details, address, and call, email, and website links for each venue</li>
+                  </ul>
+                  <p><a href="equalplace.html">Read the full EqualPlace project page</a></p>
+                </div>
+                <figure class="shot-portrait">
+                  <img src="images/equalplace-main.png" alt="EqualPlace home screen on an Android phone showing a Seattle University photo, a Seattle University search field, and a Learn more about ratings link" loading="lazy">
+                  <figcaption>EqualPlace home screen</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+          <article class="card s6" aria-labelledby="project-visiaide">
+            <div>
+              <h3 id="project-visiaide">VisiAide</h3>
+              <p class="card-wide">Blind and low-vision shoppers can't easily read labels on clothing, groceries, and supplements. That makes shopping slow, and risky for people with allergies.</p>
+              <div class="split">
+                <div>
+                  <h4>Key features</h4>
+                  <ul class="list">
+                    <li><strong>Take a photo:</strong> point the camera at a label or package and center it in the frame</li>
+                    <li><strong>Ask by voice:</strong> tap Speak and ask a question, such as What is the expiration date? The answer is read aloud</li>
+                    <li><strong>Allergy alerts:</strong> a clear warning, such as may contain peanuts, when a label mentions allergens or shared equipment</li>
+                  </ul>
+                  <p><a href="visiaide.html">Read the full VisiAide project page</a></p>
+                </div>
+                <figure class="shot-portrait">
+                  <img src="images/visiaide-main.png" alt="VisiAide phone screen with Camera and Speak buttons above a photo of a Levi Strauss 505 jeans label showing W 32 L 30, and a Thinking about your question status" loading="lazy">
+                  <figcaption>VisiAide on a phone</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="settings">
+        <div class="settings-group" role="group" aria-labelledby="theme-label">
+          <p class="settings-label" id="theme-label">Color theme</p>
+          <button type="button" data-set-theme="dark" aria-pressed="true">Dark</button>
+          <button type="button" data-set-theme="light" aria-pressed="false">Light</button>
+          <button type="button" data-set-theme="contrast" aria-pressed="false">High contrast</button>
+        </div>
+        <div class="settings-group" role="group" aria-labelledby="text-label">
+          <p class="settings-label" id="text-label">Text size</p>
+          <button type="button" data-set-text="standard" aria-pressed="true">Standard</button>
+          <button type="button" data-set-text="large" aria-pressed="false">Large</button>
+        </div>
+      </div>
+      <nav aria-label="Site map">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Rohit Sen. Built toward <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.2 AAA. Conformance is under review until audited.</p>
+    </div>
+  </footer>
+</body>
+</html>
